@@ -1,0 +1,15 @@
+=== Container Status ===
+CONTAINER ID   IMAGE                    COMMAND              CREATED              STATUS              PORTS                                         NAMES
+eef307fb14ee   ia462-hardened-app:1.0   "python -u app.py"   About a minute ago   Up About a minute   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   ia462-hardened-test
+
+=== Application Response ===
+IA462 Hardened Container is running!
+Process User ID: 999
+
+=== Runtime Security Settings ===
+ReadOnlyRootfs=true
+CapDrop=[ALL]
+SecurityOpt=[no-new-privileges:true]
+
+=== Container User ===
+uid=999(appuser) gid=999(appgroup) groups=999(appgroup)

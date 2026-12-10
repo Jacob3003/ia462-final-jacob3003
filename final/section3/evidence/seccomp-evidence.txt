@@ -1,0 +1,5 @@
+=== Docker Security Options ===
+["name=apparmor","name=seccomp,profile=builtin","name=cgroupns"]
+
+=== Container Security Options ===
+[no-new-privileges:true]
