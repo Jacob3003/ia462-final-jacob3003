@@ -1,0 +1,21 @@
+IA 462 FINAL PROJECT
+SECTION 1 - SSH SECURITY HARDENING
+
+SSH Server: OpenSSH
+Authentication: ED25519 public key
+Root Login: Disabled
+Password Authentication: Disabled
+Public Key Authentication: Enabled
+Empty Passwords: Disabled
+X11 Forwarding: Disabled
+Maximum Authentication Attempts: 3
+Login Grace Time: 30 seconds
+TCP Forwarding: Disabled
+
+Configuration:
+ /etc/ssh/sshd_config.d/00-ia462-hardening.conf
+
+Validation:
+- sshd -t passed
+- Effective SSH settings verified
+- SSH key authentication tested successfully

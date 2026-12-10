@@ -1,0 +1,10 @@
+# IA 462 Final Project - SSH Security Hardening
+
+PermitRootLogin no
+PubkeyAuthentication yes
+PasswordAuthentication no
+PermitEmptyPasswords no
+X11Forwarding no
+MaxAuthTries 3
+LoginGraceTime 30
+AllowTcpForwarding no
