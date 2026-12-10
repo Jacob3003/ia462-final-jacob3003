@@ -1,15 +1,8 @@
-=== Defender Exclusion Paths ===
-=== Defender Exclusion Extensions ===
-=== Defender Exclusion Processes ===
-=== Defender Protection Settings ===
+﻿
 
-
-AntivirusEnabled          : True
-RealTimeProtectionEnabled : True
-BehaviorMonitorEnabled    : True
-IoavProtectionEnabled     : True
-AntispywareEnabled        : True
-
+ExclusionPath      : {C:\Users\jacob\ia462-final-jacob3003\final\app}
+ExclusionExtension : 
+ExclusionProcess   : 
 
 
 
