@@ -1,0 +1,36 @@
+IA 462 FINAL PROJECT
+SECTION 1 - LINUX ENVIRONMENT VERIFICATION
+
+Operating System: Ubuntu 24.04.3 LTS
+Kernel: Linux 7.0.0-43-generic
+Architecture: x86_64
+Virtualization: VMware Workstation
+Current User: jacob
+
+Installed Security Tools:
+- osquery 5.24.1
+- Lynis 3.0.9
+
+Purpose:
+This document records the initial Linux environment
+before applying the required security hardening controls.
+
+===== SYSTEM VERIFICATION =====
+2026-12-10T10:08:37-05:00
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.04.3 LTS
+Release:	24.04
+Codename:	noble
+Linux jacob-VMware-Virtual-Platform 7.0.0-43-generic #43~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 31 06:52:47 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        59G   19G   38G  33% /
+
+===== OSQUERY =====
+osqueryi version 5.24.1
+
+===== LYNIS =====
+3.0.9
+
+===== OSQUERY SERVICE =====
+disabled
+inactive
