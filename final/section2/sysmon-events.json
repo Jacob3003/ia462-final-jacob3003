@@ -1,0 +1,703 @@
+﻿[
+    {
+        "TimeCreated":  "\/Date(1796938869992)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:41:09.989\r\nProcessGuid: {d6bfa4eb-1c75-6b1b-1204-000000000100}\r\nProcessId: 7532\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\nFileVersion: 4.18.26100.4 (79b015c6fabb20b1ccd067f376e490f0bac19809)\r\nDescription: Microsoft Defender Command-Line Utility\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: MpCmdRun.exe\r\nCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MpCmdRun.exe\" SignaturesUpdateService -ScheduleJob -UnmanagedUpdate\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=513AAE7267E7E80F225E0B9822903835,SHA256=EADB987D2174F22715F36E5C2C9F5B25AE3A6CF82425E963D0270534F0CE7AE4,IMPHASH=9037AEBFEB43058270007A1435C68DF6\r\nParentProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nParentProcessId: 7816\r\nParentImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\nParentCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\"\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938869946)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:41:09.940\r\nProcessGuid: {d6bfa4eb-1c75-6b1b-1104-000000000100}\r\nProcessId: 6356\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\nFileVersion: 4.18.26100.4 (79b015c6fabb20b1ccd067f376e490f0bac19809)\r\nDescription: Microsoft Defender Command-Line Utility\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: MpCmdRun.exe\r\nCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MpCmdRun.exe\" DownloadAiModels\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\NETWORK SERVICE\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e403-000000000000}\r\nLogonId: 0x3E4\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=513AAE7267E7E80F225E0B9822903835,SHA256=EADB987D2174F22715F36E5C2C9F5B25AE3A6CF82425E963D0270534F0CE7AE4,IMPHASH=9037AEBFEB43058270007A1435C68DF6\r\nParentProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nParentProcessId: 7816\r\nParentImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\nParentCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\"\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938869879)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:41:09.818\r\nProcessGuid: {d6bfa4eb-1c75-6b1b-0f04-000000000100}\r\nProcessId: 528\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\nFileVersion: 4.18.26100.4 (79b015c6fabb20b1ccd067f376e490f0bac19809)\r\nDescription: Microsoft Defender Command-Line Utility\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: MpCmdRun.exe\r\nCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MpCmdRun.exe\" SignatureUpdate -ScheduleJob -RestrictPrivileges\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=513AAE7267E7E80F225E0B9822903835,SHA256=EADB987D2174F22715F36E5C2C9F5B25AE3A6CF82425E963D0270534F0CE7AE4,IMPHASH=9037AEBFEB43058270007A1435C68DF6\r\nParentProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nParentProcessId: 7816\r\nParentImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\nParentCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\"\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853153)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:40:53.149\r\nProcessGuid: {d6bfa4eb-1c65-6b1b-0e04-000000000100}\r\nProcessId: 6568\r\nImage: C:\\Windows\\System32\\smartscreen.exe\r\nFileVersion: 10.0.19041.3636 (WinBuild.160101.0800)\r\nDescription: Windows Defender SmartScreen\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: smartscreen.exe\r\nCommandLine: C:\\Windows\\System32\\smartscreen.exe -Embedding\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-8df6-2c0000000000}\r\nLogonId: 0x2CF68D\r\nTerminalSessionId: 2\r\nIntegrityLevel: Medium\r\nHashes: MD5=FCEF02A990181FF75D901624C992ACA8,SHA256=AB8D788E0116C9216FCA7E9F40D014E7AE2FE64123FCC81FA98AB2BCC7946B3A,IMPHASH=CE3B5F238DD7A7EBC8F28D4250477A41\r\nParentProcessGuid: {d6bfa4eb-00f9-6b1b-0d00-000000000100}\r\nParentProcessId: 764\r\nParentImage: C:\\Windows\\System32\\svchost.exe\r\nParentCommandLine: C:\\Windows\\system32\\svchost.exe -k DcomLaunch -p\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938852980)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:40:52.969\r\nProcessGuid: {d6bfa4eb-1c64-6b1b-0d04-000000000100}\r\nProcessId: 7348\r\nImage: C:\\Windows\\System32\\taskhostw.exe\r\nFileVersion: 10.0.19041.3636 (WinBuild.160101.0800)\r\nDescription: Host Process for Windows Tasks\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: taskhostw.exe\r\nCommandLine: taskhostw.exe -RegisterDevice -ProtectionStateChanged -FreeNetworkOnly\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=9D68EEF2D82A328F0ECE1B641E5728CC,SHA256=976BB3FB062818E9643EC7F65BE2F267B90F63BD9F8BE0E6212D131183136140,IMPHASH=3A0C6863CDE566AF997DB2DEFFF9D924\r\nParentProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nParentProcessId: 1020\r\nParentImage: C:\\Windows\\System32\\svchost.exe\r\nParentCommandLine: C:\\Windows\\System32\\svchost.exe -k netsvcs -p\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938665126)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:37:45.120\r\nProcessGuid: {d6bfa4eb-1ba9-6b1b-0c04-000000000100}\r\nProcessId: 8060\r\nImage: C:\\Windows\\System32\\notepad.exe\r\nFileVersion: 10.0.19041.3636 (WinBuild.160101.0800)\r\nDescription: Notepad\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: NOTEPAD.EXE\r\nCommandLine: \"C:\\Windows\\system32\\notepad.exe\" \r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=E60295D4D202496C1D689343BB58C9E0,SHA256=BAEFAFD4C558E8EC66A5772B8AC8DC18D51789CCAF97BE5FC66CD63A71CAF75C,IMPHASH=09ED737A03DB7295BF734A9953F6EB5E\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938619639)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-10 17:50:13.967\r\nProcessGuid: {d6bfa4eb-d83e-6b1a-5601-000000000100}\r\nProcessId: 4496\r\nImage: C:\\Users\\[REDACTED-USER]\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nProtocol: tcp\r\nInitiated: true\r\nSourceIsIpv6: false\r\nSourceIp: [REDACTED-IP]\r\nSourceHostname: [REDACTED-COMPUTER].localdomain\r\nSourcePort: 50660\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: 74.151.238.136\r\nDestinationHostname: -\r\nDestinationPort: 443\r\nDestinationPortName: https"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938615417)\/",
+        "Id":  22,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Dns query:\r\nRuleName: -\r\nUtcTime: 2026-12-10 17:50:09.080\r\nProcessGuid: {00000000-0000-0000-0000-000000000000}\r\nProcessId: 1328\r\nQueryName: ecs.office.com\r\nQueryStatus: 0\r\nQueryResults: type:  5 ecs.office.trafficmanager.net;type:  5 mira.config.skype.com;type:  5 atm.teams.mira.tm.svc.cloud.microsoft;52.123.250.153;52.123.250.134;52.123.250.159;52.123.250.138;52.123.250.133;52.123.250.150;52.123.250.140;52.123.250.151;\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nUser: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938613457)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:36:53.455\r\nProcessGuid: {d6bfa4eb-1b75-6b1b-0b04-000000000100}\r\nProcessId: 6976\r\nImage: C:\\Windows\\System32\\reg.exe\r\nFileVersion: 10.0.19041.1 (WinBuild.160101.0800)\r\nDescription: Registry Console Tool\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: reg.exe\r\nCommandLine: \"C:\\Windows\\system32\\reg.exe\" query HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging /v EnableScriptBlockLogging\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938607282)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:36:47.280\r\nProcessGuid: {d6bfa4eb-1b6f-6b1b-0a04-000000000100}\r\nProcessId: 728\r\nImage: C:\\Windows\\System32\\reg.exe\r\nFileVersion: 10.0.19041.1 (WinBuild.160101.0800)\r\nDescription: Registry Console Tool\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: reg.exe\r\nCommandLine: \"C:\\Windows\\system32\\reg.exe\" query HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit\\ProcessCreation /v IncludeCmdLine_Enabled\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938600928)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:36:40.926\r\nProcessGuid: {d6bfa4eb-1b68-6b1b-0904-000000000100}\r\nProcessId: 6044\r\nImage: C:\\Windows\\System32\\auditpol.exe\r\nFileVersion: 10.0.19041.3636 (WinBuild.160101.0800)\r\nDescription: Audit Policy Program\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: AUDITPOL.EXE\r\nCommandLine: \"C:\\Windows\\system32\\auditpol.exe\" /get \"/subcategory:Process Creation\"\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=FED686439FB08FF93E57FBFCBD0680D1,SHA256=7BA722D381AA8AF4EE7091B421EFBA1568C56309BF78803AF939C888B5CB1427,IMPHASH=90AC86A122E388FC7E7952289389E5B0\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938581320)\/",
+        "Id":  22,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Dns query:\r\nRuleName: -\r\nUtcTime: 2026-12-10 17:49:35.008\r\nProcessGuid: {00000000-0000-0000-0000-000000000000}\r\nProcessId: 1328\r\nQueryName: ecs.office.com\r\nQueryStatus: 0\r\nQueryResults: type:  5 ecs.office.trafficmanager.net;type:  5 mira.config.skype.com;type:  5 atm.teams.mira.tm.svc.cloud.microsoft;52.123.250.156;52.123.250.138;52.123.250.146;52.123.250.175;52.123.250.158;52.123.250.155;52.123.250.185;52.123.250.170;\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nUser: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938547552)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:35:47.548\r\nProcessGuid: {d6bfa4eb-1b33-6b1b-0804-000000000100}\r\nProcessId: 2496\r\nImage: C:\\Windows\\System32\\auditpol.exe\r\nFileVersion: 10.0.19041.3636 (WinBuild.160101.0800)\r\nDescription: Audit Policy Program\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: AUDITPOL.EXE\r\nCommandLine: \"C:\\Windows\\system32\\auditpol.exe\" /set \"/subcategory:Process Creation\" /success:enable /failure:enable\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=FED686439FB08FF93E57FBFCBD0680D1,SHA256=7BA722D381AA8AF4EE7091B421EFBA1568C56309BF78803AF939C888B5CB1427,IMPHASH=90AC86A122E388FC7E7952289389E5B0\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938522504)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:35:22.499\r\nProcessGuid: {d6bfa4eb-1b1a-6b1b-0704-000000000100}\r\nProcessId: 4684\r\nImage: C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\r\nFileVersion: 1.3.327.23\r\nDescription: Microsoft Edge Update\r\nProduct: Microsoft Edge Update\r\nCompany: Microsoft Corporation\r\nOriginalFileName: MicrosoftEdgeUpdate.exe\r\nCommandLine: \"C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\" /ua /installsource core\r\nCurrentDirectory: C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\1.3.327.23\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=EDA734DC32C285758F46F49BA5D800D3,SHA256=7DA53C163536C5567960AF7366A61AF0FA1983DC371FEC6CCF113CEB662CC727,IMPHASH=CD3B2D99C6655A5D4A14E30E380F5BF9\r\nParentProcessGuid: {d6bfa4eb-d6f5-6b1a-7a00-000000000100}\r\nParentProcessId: 5720\r\nParentImage: C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\r\nParentCommandLine: \"C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\" /c\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938509173)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:35:09.166\r\nProcessGuid: {d6bfa4eb-1b0d-6b1b-0604-000000000100}\r\nProcessId: 5160\r\nImage: C:\\Windows\\System32\\reg.exe\r\nFileVersion: 10.0.19041.1 (WinBuild.160101.0800)\r\nDescription: Registry Console Tool\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: reg.exe\r\nCommandLine: \"C:\\Windows\\system32\\reg.exe\" query HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging /v EnableScriptBlockLogging\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938501171)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:35:01.158\r\nProcessGuid: {d6bfa4eb-1b05-6b1b-0504-000000000100}\r\nProcessId: 7432\r\nImage: C:\\Windows\\System32\\reg.exe\r\nFileVersion: 10.0.19041.1 (WinBuild.160101.0800)\r\nDescription: Registry Console Tool\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: reg.exe\r\nCommandLine: \"C:\\Windows\\system32\\reg.exe\" query HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit\\ProcessCreation /v IncludeCmdLine_Enabled\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938495636)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:34:55.625\r\nProcessGuid: {d6bfa4eb-1aff-6b1b-0404-000000000100}\r\nProcessId: 7724\r\nImage: C:\\Windows\\System32\\auditpol.exe\r\nFileVersion: 10.0.19041.3636 (WinBuild.160101.0800)\r\nDescription: Audit Policy Program\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: AUDITPOL.EXE\r\nCommandLine: \"C:\\Windows\\system32\\auditpol.exe\" /get \"/subcategory:Process Creation\"\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=FED686439FB08FF93E57FBFCBD0680D1,SHA256=7BA722D381AA8AF4EE7091B421EFBA1568C56309BF78803AF939C888B5CB1427,IMPHASH=90AC86A122E388FC7E7952289389E5B0\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320772)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.770\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\fvereseal.dll\r\nCreationUtcTime: 2025-10-10 14:40:52.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320767)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.756\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\WinREAgent.dll\r\nCreationUtcTime: 2025-10-10 18:30:56.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320764)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.756\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\ReserveManager.dll\r\nCreationUtcTime: 2025-10-10 14:25:22.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320758)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.756\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\TurboStack.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320732)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.724\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\wcp.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320730)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.724\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UAOneSettings.dll\r\nCreationUtcTime: 2025-10-10 14:40:16.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320726)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.724\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\Mitigation.dll\r\nCreationUtcTime: 2025-10-10 18:33:48.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320719)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.708\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\dpx.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938320701)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:32:00.692\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UpdateAgent.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316599)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.590\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\fvereseal.dll\r\nCreationUtcTime: 2025-10-10 14:40:52.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316595)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.590\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\WinREAgent.dll\r\nCreationUtcTime: 2025-10-10 18:30:56.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316592)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.590\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\ReserveManager.dll\r\nCreationUtcTime: 2025-10-10 14:25:22.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316587)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.575\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\TurboStack.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316562)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.558\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\wcp.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316560)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.558\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UAOneSettings.dll\r\nCreationUtcTime: 2025-10-10 14:40:16.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316556)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.543\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\Mitigation.dll\r\nCreationUtcTime: 2025-10-10 18:33:48.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316550)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.543\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\dpx.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938316533)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:56.527\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UpdateAgent.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938299286)\/",
+        "Id":  5,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process terminated:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:39.276\r\nProcessGuid: {d6bfa4eb-19f9-6b1b-9003-000000000100}\r\nProcessId: 5880\r\nImage: C:\\Users\\[REDACTED-USER]\\AppData\\Local\\Microsoft\\OneDrive\\OneDriveStandaloneUpdater.exe\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938284059)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:24.045\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\UAOneSettings.dll\r\nCreationUtcTime: 2023-09-14 08:01:58.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938284056)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:24.045\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\Mitigation.dll\r\nCreationUtcTime: 2023-09-14 11:46:28.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938284050)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:24.045\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\Dpx.dll\r\nCreationUtcTime: 2023-09-14 07:47:40.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938284042)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:24.029\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\ExeUpdateAgent.dll\r\nCreationUtcTime: 2023-09-14 08:02:12.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938284025)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:24.013\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\UpdateAgent.dll\r\nCreationUtcTime: 2023-09-14 07:47:30.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283842)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.841\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\fvereseal.dll\r\nCreationUtcTime: 2025-10-10 14:40:52.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283837)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.825\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\WinREAgent.dll\r\nCreationUtcTime: 2025-10-10 18:30:56.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283834)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.825\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\ReserveManager.dll\r\nCreationUtcTime: 2025-10-10 14:25:22.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283828)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.825\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\TurboStack.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283802)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.794\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\wcp.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283800)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.794\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UAOneSettings.dll\r\nCreationUtcTime: 2025-10-10 14:40:16.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283798)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.794\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\Mitigation.dll\r\nCreationUtcTime: 2025-10-10 18:33:48.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283790)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.778\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\dpx.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938283773)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:23.763\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UpdateAgent.dll\r\nCreationUtcTime: 2025-10-10 14:25:24.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938282598)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:22.584\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\UAOneSettings.dll\r\nCreationUtcTime: 2023-09-14 08:01:58.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938282595)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:22.584\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\Mitigation.dll\r\nCreationUtcTime: 2023-09-14 11:46:28.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938282590)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:22.584\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\Dpx.dll\r\nCreationUtcTime: 2023-09-14 07:47:40.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938282583)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:22.569\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\ExeUpdateAgent.dll\r\nCreationUtcTime: 2023-09-14 08:02:12.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938282567)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:22.552\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\UpdateAgent.dll\r\nCreationUtcTime: 2023-09-14 07:47:30.000\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938282223)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-10 17:44:35.881\r\nProcessGuid: {d6bfa4eb-d83e-6b1a-5601-000000000100}\r\nProcessId: 4496\r\nImage: C:\\Users\\[REDACTED-USER]\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nProtocol: tcp\r\nInitiated: true\r\nSourceIsIpv6: false\r\nSourceIp: [REDACTED-IP]\r\nSourceHostname: [REDACTED-COMPUTER].localdomain\r\nSourcePort: 50630\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: 150.171.22.11\r\nDestinationHostname: -\r\nDestinationPort: 443\r\nDestinationPortName: https"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938281658)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: T1183,IFEO\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:21.642\r\nProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nProcessId: 7816\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\r\nTargetObject: HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options\\DefenderAgentScan.exe\\MitigationOptions\r\nDetails: QWORD (0x00501010-0x00000000)\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938279698)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: EXE\r\nUtcTime: 2026-12-10 21:31:19.691\r\nProcessGuid: {d6bfa4eb-1a02-6b1b-9c03-000000000100}\r\nProcessId: 1304\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\unifiedinstaller.exe\r\nCreationUtcTime: 2026-12-10 21:31:19.691\r\nUser: NT AUTHORITY\\NETWORK SERVICE"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938274130)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:14.116\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\UAOneSettings.dll\r\nCreationUtcTime: 2026-12-10 21:31:14.116\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938274129)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:14.116\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\Mitigation.dll\r\nCreationUtcTime: 2026-12-10 21:31:14.116\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938274116)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:14.101\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\Dpx.dll\r\nCreationUtcTime: 2026-12-10 21:31:14.101\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938274108)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:14.101\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\ExeUpdateAgent.dll\r\nCreationUtcTime: 2026-12-10 21:31:14.101\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938274091)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:14.085\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\574ea5e93a93625d3c1b7092246bf566\\Metadata\\UpdateAgent.dll\r\nCreationUtcTime: 2026-12-10 21:31:14.085\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273182)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.173\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\fvereseal.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.173\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273179)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.173\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\WinREAgent.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.173\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273176)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.173\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\ReserveManager.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.173\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273170)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.166\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\TurboStack.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.166\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273147)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.135\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\wcp.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.135\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273145)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.135\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UAOneSettings.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.135\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273142)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.135\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\Mitigation.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.135\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273137)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.135\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\dpx.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.135\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938273119)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:13.119\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\9d01866b9626c1aaf1de9db17038e23e\\Metadata\\UpdateAgent.dll\r\nCreationUtcTime: 2026-12-10 21:31:13.104\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938272110)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: DLL\r\nUtcTime: 2026-12-10 21:31:12.104\r\nProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nProcessId: 7816\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\r\nTargetFilename: C:\\ProgramData\\Microsoft\\Windows Defender\\Definition Updates\\{7C750975-CA39-4B76-81EF-C711FD3B0868}\\mpengine.dll\r\nCreationUtcTime: 2026-12-10 21:31:12.104\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938271544)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:11.536\r\nProcessGuid: {d6bfa4eb-1a1f-6b1b-0104-000000000100}\r\nProcessId: 8032\r\nImage: C:\\Windows\\System32\\MpSigStub.exe\r\nFileVersion: 1.1.24010.2001 (7122f19e8a45ed98fbe41ea0bdadf251e45717f9)\r\nDescription: Microsoft Malware Protection Signature Update Stub\r\nProduct: Microsoft Malware Protection\r\nCompany: Microsoft Corporation\r\nOriginalFileName: MpSigStub.exe\r\nCommandLine: C:\\Windows\\system32\\MpSigStub.exe /stub 1.1.24010.2001 /payload 1.465.36.0 /MpWUStub /program C:\\Windows\\SoftwareDistribution\\Download\\Install\\AM_Delta.exe WD /q\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=71CF589293424C4389202C7F1752FB2D,SHA256=071B0D3A08503A8B88AEEDA1D20F371A563377028F6E252DC66CCE60AB8F823E,IMPHASH=73D10F665B566678AC1DDF9942FDAEA0\r\nParentProcessGuid: {d6bfa4eb-1a1f-6b1b-ff03-000000000100}\r\nParentProcessId: 7356\r\nParentImage: C:\\Windows\\System32\\wuauclt.exe\r\nParentCommandLine: \"C:\\Windows\\system32\\wuauclt.exe\" /UpdateDeploymentProvider UpdateDeploymentProvider.dll /ClassId 1da61bd7-3e3b-4df6-8cae-920948249afe /RunHandlerComServer\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938271510)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:11.492\r\nProcessGuid: {d6bfa4eb-1a1f-6b1b-0004-000000000100}\r\nProcessId: 5648\r\nImage: C:\\Windows\\SoftwareDistribution\\Download\\Install\\AM_Delta.exe\r\nFileVersion: 1.465.36.0\r\nDescription: AntiMalware Definition Update\r\nProduct: Microsoft Malware Protection\r\nCompany: Microsoft Corporation\r\nOriginalFileName: AM_Delta.exe\r\nCommandLine: \"C:\\Windows\\SoftwareDistribution\\Download\\Install\\AM_Delta.exe\" WD /q\r\nCurrentDirectory: C:\\Windows\\SoftwareDistribution\\Download\\Install\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=189E7936CBF22639ACDE0C070C374435,SHA256=5715FD28BBFBF55307CC58E995BBB71A9A8C7C3446CB86466E4E392A6560ECA2,IMPHASH=52CEE9C1BC4BDA1F4F98A36E5EF61615\r\nParentProcessGuid: {d6bfa4eb-1a1f-6b1b-ff03-000000000100}\r\nParentProcessId: 7356\r\nParentImage: C:\\Windows\\System32\\wuauclt.exe\r\nParentCommandLine: \"C:\\Windows\\system32\\wuauclt.exe\" /UpdateDeploymentProvider UpdateDeploymentProvider.dll /ClassId 1da61bd7-3e3b-4df6-8cae-920948249afe /RunHandlerComServer\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938271463)\/",
+        "Id":  11,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "File created:\r\nRuleName: EXE\r\nUtcTime: 2026-12-10 21:31:11.458\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-1300-000000000100}\r\nProcessId: 1020\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetFilename: C:\\Windows\\SoftwareDistribution\\Download\\Install\\AM_Delta.exe\r\nCreationUtcTime: 2026-12-10 21:31:11.458\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938271328)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:11.326\r\nProcessGuid: {d6bfa4eb-1a1f-6b1b-ff03-000000000100}\r\nProcessId: 7356\r\nImage: C:\\Windows\\System32\\wuauclt.exe\r\nFileVersion: 10.0.19041.3693 (WinBuild.160101.0800)\r\nDescription: Windows Update\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: wuauclt.exe\r\nCommandLine: \"C:\\Windows\\system32\\wuauclt.exe\" /UpdateDeploymentProvider UpdateDeploymentProvider.dll /ClassId 1da61bd7-3e3b-4df6-8cae-920948249afe /RunHandlerComServer\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=82043B06AFFBEDE7435E172578674C07,SHA256=9A97F029B98613E742F3C41203D8D470F5F97AE8F02E474CD2F9E561D7D5B771,IMPHASH=7877CD5A9A148C0EF0276A038CD3E108\r\nParentProcessGuid: {d6bfa4eb-19f9-6b1b-9103-000000000100}\r\nParentProcessId: 4344\r\nParentImage: C:\\Windows\\System32\\MoUsoCoreWorker.exe\r\nParentCommandLine: C:\\Windows\\System32\\mousocoreworker.exe -Embedding\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938271299)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: T1183,IFEO\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:11.293\r\nProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nProcessId: 7816\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\r\nTargetObject: HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options\\DefenderAgentScan.exe\\MitigationOptions\r\nDetails: QWORD (0x00501010-0x00000000)\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938271260)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: T1031,T1050\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:11.258\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-0b00-000000000100}\r\nProcessId: 632\r\nImage: C:\\Windows\\system32\\services.exe\r\nTargetObject: HKLM\\System\\CurrentControlSet\\Services\\KslD\\ImagePath\r\nDetails: system32\\drivers\\wd\\KslD.sys\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938271259)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: T1031,T1050\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:11.258\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-0b00-000000000100}\r\nProcessId: 632\r\nImage: C:\\Windows\\system32\\services.exe\r\nTargetObject: HKLM\\System\\CurrentControlSet\\Services\\KslD\\Start\r\nDetails: DWORD (0x00000003)\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938270240)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:10.224\r\nProcessGuid: {d6bfa4eb-1a1e-6b1b-fe03-000000000100}\r\nProcessId: 5036\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\DefenderSessionHelper.exe\r\nFileVersion: 4.18.26100.4 (79b015c6fabb20b1ccd067f376e490f0bac19809)\r\nDescription: Microsoft Defender Session Helper\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: DefenderSessionHelper.exe\r\nCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\DefenderSessionHelper.exe\"\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-8df6-2c0000000000}\r\nLogonId: 0x2CF68D\r\nTerminalSessionId: 2\r\nIntegrityLevel: Medium\r\nHashes: MD5=D668FC668EEED941E868B94C376DD066,SHA256=AF8BDFC0F37AE05564E810ECCE5DF8AEB39619E2E6D3C264968EECE9700E33A1,IMPHASH=E7FDDE3208BB9A451D8548D3335B082F\r\nParentProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nParentProcessId: 7816\r\nParentImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\nParentCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\"\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938270212)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: T1031,T1050\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:10.203\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-0b00-000000000100}\r\nProcessId: 632\r\nImage: C:\\Windows\\system32\\services.exe\r\nTargetObject: HKLM\\System\\CurrentControlSet\\Services\\WdAiNisDrv\\Start\r\nDetails: DWORD (0x00000004)\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938270190)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: T1031,T1050\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:10.171\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-0b00-000000000100}\r\nProcessId: 632\r\nImage: C:\\Windows\\system32\\services.exe\r\nTargetObject: HKLM\\System\\CurrentControlSet\\Services\\WdAiNisDrv\\ImagePath\r\nDetails: system32\\drivers\\wd\\WdAiNisDrv.sys\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938270190)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: T1031,T1050\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:10.171\r\nProcessGuid: {d6bfa4eb-00f9-6b1b-0b00-000000000100}\r\nProcessId: 632\r\nImage: C:\\Windows\\system32\\services.exe\r\nTargetObject: HKLM\\System\\CurrentControlSet\\Services\\WdAiNisDrv\\Start\r\nDetails: DWORD (0x00000003)\r\nUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938269864)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:09.830\r\nProcessGuid: {d6bfa4eb-1a1d-6b1b-fd03-000000000100}\r\nProcessId: 3220\r\nImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\NisSrv.exe\r\nFileVersion: 4.18.26100.4 (79b015c6fabb20b1ccd067f376e490f0bac19809)\r\nDescription: Microsoft Defender Network Inspection Service\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: NisSrv.exe\r\nCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\NisSrv.exe\"\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\LOCAL SERVICE\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e503-000000000000}\r\nLogonId: 0x3E5\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=7D6FBD31916B7F0ED7EEF52B345CF628,SHA256=621546E7DA49C5A91893EE6F2FEF53715A57C20D54BADAE8928489127E933DFA,IMPHASH=4453D91578C60D20D49215856AC70B41\r\nParentProcessGuid: {d6bfa4eb-00f9-6b1b-0b00-000000000100}\r\nParentProcessId: 632\r\nParentImage: C:\\Windows\\System32\\services.exe\r\nParentCommandLine: C:\\Windows\\system32\\services.exe\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938267176)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:07.174\r\nProcessGuid: {d6bfa4eb-1a1b-6b1b-fc03-000000000100}\r\nProcessId: 6820\r\nImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git.exe\r\nFileVersion: 2.56.1.windows.2\r\nDescription: Git for Windows\r\nProduct: Git\r\nCompany: The Git Development Community\r\nOriginalFileName: git.exe\r\nCommandLine: git pack-objects --revs --stdout --thin --delta-base-offset --all-progress\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=3896DDD11F879520060A6D8B92639B4F,SHA256=E7A4965B06AA75AC8F1ED6799E19567C30A268E4F12412E748D162C04414D0F0,IMPHASH=0DFD166030A350F36EB611F9046129EC\r\nParentProcessGuid: {d6bfa4eb-1a1b-6b1b-fb03-000000000100}\r\nParentProcessId: 1812\r\nParentImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git.exe\r\nParentCommandLine: git send-pack --stateless-rpc --helper-status --thin --progress https://github.com/Jacob3003/ia462-final-jacob3003.git/ --stdin\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938267096)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:07.001\r\nProcessGuid: {d6bfa4eb-1a1b-6b1b-fb03-000000000100}\r\nProcessId: 1812\r\nImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git.exe\r\nFileVersion: 2.56.1.windows.2\r\nDescription: Git for Windows\r\nProduct: Git\r\nCompany: The Git Development Community\r\nOriginalFileName: git.exe\r\nCommandLine: git send-pack --stateless-rpc --helper-status --thin --progress https://github.com/Jacob3003/ia462-final-jacob3003.git/ --stdin\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=3896DDD11F879520060A6D8B92639B4F,SHA256=E7A4965B06AA75AC8F1ED6799E19567C30A268E4F12412E748D162C04414D0F0,IMPHASH=0DFD166030A350F36EB611F9046129EC\r\nParentProcessGuid: {d6bfa4eb-1a19-6b1b-f603-000000000100}\r\nParentProcessId: 4312\r\nParentImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git-remote-https.exe\r\nParentCommandLine: git-remote-https origin https://github.com/Jacob3003/ia462-final-jacob3003.git\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938266910)\/",
+        "Id":  22,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Dns query:\r\nRuleName: -\r\nUtcTime: 2026-12-10 17:44:20.981\r\nProcessGuid: {00000000-0000-0000-0000-000000000000}\r\nProcessId: 4312\r\nQueryName: github.com\r\nQueryStatus: 0\r\nQueryResults: 140.82.114.4;\r\nImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git-remote-https.exe\r\nUser: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938266910)\/",
+        "Id":  22,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Dns query:\r\nRuleName: -\r\nUtcTime: 2026-12-10 17:44:20.946\r\nProcessGuid: {00000000-0000-0000-0000-000000000000}\r\nProcessId: 4312\r\nQueryName: github.com\r\nQueryStatus: 9501\r\nQueryResults: -\r\nImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git-remote-https.exe\r\nUser: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938266419)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:06.417\r\nProcessGuid: {d6bfa4eb-1a1a-6b1b-fa03-000000000100}\r\nProcessId: 2600\r\nImage: C:\\Program Files\\GitHub CLI\\gh.exe\r\nFileVersion: 2.106.1 (2026-12-04)\r\nDescription: GitHub CLI\r\nProduct: GitHub CLI\r\nCompany: GitHub\r\nOriginalFileName: gh.exe\r\nCommandLine: \"C:\\Program Files\\GitHub CLI\\gh.exe\" auth git-credential store\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=B9DD97AFDC7C241E29481B2C6FF5AFFC,SHA256=2DBA4233AA9E8AE3D4B779EA575D2FCC12641F6EF077FD4FEBE5E8FB1B895F62,IMPHASH=ED8B780A3CE7CA4ABA78A21F6BC3D4E0\r\nParentProcessGuid: {d6bfa4eb-1a1a-6b1b-f903-000000000100}\r\nParentProcessId: 5316\r\nParentImage: C:\\Program Files\\Git\\usr\\bin\\sh.exe\r\nParentCommandLine: \"C:/Program Files/Git/usr/bin/sh.exe\" -c \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential store\" \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential store\"\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938266392)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:06.391\r\nProcessGuid: {d6bfa4eb-1a1a-6b1b-f903-000000000100}\r\nProcessId: 5316\r\nImage: C:\\Program Files\\Git\\usr\\bin\\sh.exe\r\nFileVersion: -\r\nDescription: -\r\nProduct: -\r\nCompany: -\r\nOriginalFileName: -\r\nCommandLine: \"C:/Program Files/Git/usr/bin/sh.exe\" -c \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential store\" \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential store\"\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=6AE678EABD13A94A3B6C6689B9CC5249,SHA256=3FDB5DB63B4182AE86A531FDCD26493DC3DF92577C1F09A47BCF7A3F804ACBEF,IMPHASH=8E6DF21BAEBF68CC126345D8EDCA4189\r\nParentProcessGuid: {d6bfa4eb-1a19-6b1b-f603-000000000100}\r\nParentProcessId: 4312\r\nParentImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git-remote-https.exe\r\nParentCommandLine: git-remote-https origin https://github.com/Jacob3003/ia462-final-jacob3003.git\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938265488)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:05.486\r\nProcessGuid: {d6bfa4eb-1a19-6b1b-f803-000000000100}\r\nProcessId: 3712\r\nImage: C:\\Program Files\\GitHub CLI\\gh.exe\r\nFileVersion: 2.106.1 (2026-12-04)\r\nDescription: GitHub CLI\r\nProduct: GitHub CLI\r\nCompany: GitHub\r\nOriginalFileName: gh.exe\r\nCommandLine: \"C:\\Program Files\\GitHub CLI\\gh.exe\" auth git-credential get\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=B9DD97AFDC7C241E29481B2C6FF5AFFC,SHA256=2DBA4233AA9E8AE3D4B779EA575D2FCC12641F6EF077FD4FEBE5E8FB1B895F62,IMPHASH=ED8B780A3CE7CA4ABA78A21F6BC3D4E0\r\nParentProcessGuid: {d6bfa4eb-1a19-6b1b-f703-000000000100}\r\nParentProcessId: 5412\r\nParentImage: C:\\Program Files\\Git\\usr\\bin\\sh.exe\r\nParentCommandLine: \"C:/Program Files/Git/usr/bin/sh.exe\" -c \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential get\" \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential get\"\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938265454)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:05.453\r\nProcessGuid: {d6bfa4eb-1a19-6b1b-f703-000000000100}\r\nProcessId: 5412\r\nImage: C:\\Program Files\\Git\\usr\\bin\\sh.exe\r\nFileVersion: -\r\nDescription: -\r\nProduct: -\r\nCompany: -\r\nOriginalFileName: -\r\nCommandLine: \"C:/Program Files/Git/usr/bin/sh.exe\" -c \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential get\" \"\u0027C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\u0027 auth git-credential get\"\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=6AE678EABD13A94A3B6C6689B9CC5249,SHA256=3FDB5DB63B4182AE86A531FDCD26493DC3DF92577C1F09A47BCF7A3F804ACBEF,IMPHASH=8E6DF21BAEBF68CC126345D8EDCA4189\r\nParentProcessGuid: {d6bfa4eb-1a19-6b1b-f603-000000000100}\r\nParentProcessId: 4312\r\nParentImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git-remote-https.exe\r\nParentCommandLine: git-remote-https origin https://github.com/Jacob3003/ia462-final-jacob3003.git\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938265198)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:05.196\r\nProcessGuid: {d6bfa4eb-1a19-6b1b-f603-000000000100}\r\nProcessId: 4312\r\nImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git-remote-https.exe\r\nFileVersion: 2.56.1.windows.2\r\nDescription: Git for Windows\r\nProduct: Git\r\nCompany: The Git Development Community\r\nOriginalFileName: git.exe\r\nCommandLine: git-remote-https origin https://github.com/Jacob3003/ia462-final-jacob3003.git\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=7BE47D03D5BD105828D3451A396DA432,SHA256=173F2E7C1811319773541D53120DD0DB6363C6C57F6BC38F98B327606962BEFD,IMPHASH=2748471CB41115ED0EF1B77CE44918B9\r\nParentProcessGuid: {d6bfa4eb-1a19-6b1b-f503-000000000100}\r\nParentProcessId: 3168\r\nParentImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git.exe\r\nParentCommandLine: git remote-https origin https://github.com/Jacob3003/ia462-final-jacob3003.git\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938265181)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:05.180\r\nProcessGuid: {d6bfa4eb-1a19-6b1b-f503-000000000100}\r\nProcessId: 3168\r\nImage: C:\\Program Files\\Git\\ucrt64\\libexec\\git-core\\git.exe\r\nFileVersion: 2.56.1.windows.2\r\nDescription: Git for Windows\r\nProduct: Git\r\nCompany: The Git Development Community\r\nOriginalFileName: git.exe\r\nCommandLine: git remote-https origin https://github.com/Jacob3003/ia462-final-jacob3003.git\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=3896DDD11F879520060A6D8B92639B4F,SHA256=E7A4965B06AA75AC8F1ED6799E19567C30A268E4F12412E748D162C04414D0F0,IMPHASH=0DFD166030A350F36EB611F9046129EC\r\nParentProcessGuid: {d6bfa4eb-1a19-6b1b-f403-000000000100}\r\nParentProcessId: 2896\r\nParentImage: C:\\Program Files\\Git\\ucrt64\\bin\\git.exe\r\nParentCommandLine: git.exe push origin main\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938265147)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:05.146\r\nProcessGuid: {d6bfa4eb-1a19-6b1b-f403-000000000100}\r\nProcessId: 2896\r\nImage: C:\\Program Files\\Git\\ucrt64\\bin\\git.exe\r\nFileVersion: 2.56.1.windows.2\r\nDescription: Git for Windows\r\nProduct: Git\r\nCompany: The Git Development Community\r\nOriginalFileName: git.exe\r\nCommandLine: git.exe push origin main\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=3896DDD11F879520060A6D8B92639B4F,SHA256=E7A4965B06AA75AC8F1ED6799E19567C30A268E4F12412E748D162C04414D0F0,IMPHASH=0DFD166030A350F36EB611F9046129EC\r\nParentProcessGuid: {d6bfa4eb-1a19-6b1b-f303-000000000100}\r\nParentProcessId: 1956\r\nParentImage: C:\\Program Files\\Git\\cmd\\git.exe\r\nParentCommandLine: \"C:\\Program Files\\Git\\cmd\\git.exe\" push origin main\r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938265136)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:05.136\r\nProcessGuid: {d6bfa4eb-1a19-6b1b-f303-000000000100}\r\nProcessId: 1956\r\nImage: C:\\Program Files\\Git\\cmd\\git.exe\r\nFileVersion: 2.56.1.windows.2\r\nDescription: Git for Windows\r\nProduct: Git\r\nCompany: The Git Development Community\r\nOriginalFileName: git.exe\r\nCommandLine: \"C:\\Program Files\\Git\\cmd\\git.exe\" push origin main\r\nCurrentDirectory: C:\\Users\\[REDACTED-USER]\\ia462-final-jacob3003\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}\r\nLogonId: 0x2CF655\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: MD5=A94B4579EFB8455E8273D3B5E0573A1F,SHA256=EB67DCD0F977339831558D5CBD0E8896C3B3B78EEF50F707DF403830E2C6E696,IMPHASH=894CF4F65CA77C51314794084A23DDCE\r\nParentProcessGuid: {d6bfa4eb-e1ba-6b1a-1503-000000000100}\r\nParentProcessId: 6912\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: [REDACTED-COMPUTER]\\[REDACTED-USER]"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938263586)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:03.583\r\nProcessGuid: {d6bfa4eb-1a17-6b1b-f103-000000000100}\r\nProcessId: 6752\r\nImage: C:\\Windows\\System32\\SecurityHealthHost.exe\r\nFileVersion: 4.18.1907.16384 (WinBuild.160101.0800)\r\nDescription: Windows Security Health Host\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: SecurityHealthHost.exe\r\nCommandLine: C:\\Windows\\System32\\SecurityHealthHost.exe {08728914-3F57-4D52-9E31-49DAECA5A80A} -Embedding\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: [REDACTED-COMPUTER]\\[REDACTED-USER]\r\nLogonGuid: {d6bfa4eb-d7bd-6b1a-8df6-2c0000000000}\r\nLogonId: 0x2CF68D\r\nTerminalSessionId: 2\r\nIntegrityLevel: Medium\r\nHashes: MD5=28FE7220621DE0BE51542166052F5CB9,SHA256=EC8038141F11A4FA280BD854A5179F9396B0CA13F2F877E013A445B32869203B,IMPHASH=4E28FDA241BEFA94F219E0683850258F\r\nParentProcessGuid: {d6bfa4eb-00f9-6b1b-0d00-000000000100}\r\nParentProcessId: 764\r\nParentImage: C:\\Windows\\System32\\svchost.exe\r\nParentCommandLine: C:\\Windows\\system32\\svchost.exe -k DcomLaunch -p\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938262791)\/",
+        "Id":  13,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Registry value set:\r\nRuleName: -\r\nEventType: SetValue\r\nUtcTime: 2026-12-10 21:31:02.782\r\nProcessGuid: {d6bfa4eb-00fe-6b1b-1e00-000000000100}\r\nProcessId: 1388\r\nImage: C:\\Windows\\System32\\svchost.exe\r\nTargetObject: HKU\\.DEFAULT\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyEnable\r\nDetails: DWORD (0x00000000)\r\nUser: NT AUTHORITY\\LOCAL SERVICE"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938262512)\/",
+        "Id":  1,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-10 21:31:02.511\r\nProcessGuid: {d6bfa4eb-1a16-6b1b-ee03-000000000100}\r\nProcessId: 4996\r\nImage: C:\\Windows\\System32\\wevtutil.exe\r\nFileVersion: 10.0.19041.3636 (WinBuild.160101.0800)\r\nDescription: Eventing Command Line Utility\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: wevtutil.exe\r\nCommandLine: C:\\Windows\\system32\\wevtutil.exe install-manifest C:\\Windows\\TEMP\\5B728502-E42F-B734-F539-6C53ABE2E8F3.man \"/resourceFilePath:C:\\ProgramData\\Microsoft\\Windows Defender\\Definition Updates\\StableEngineEtwLocation\\mpengine_etw.dll\" \"/messageFilePath:C:\\ProgramData\\Microsoft\\Windows Defender\\Definition Updates\\StableEngineEtwLocation\\mpengine_etw.dll\" \"/parameterFilePath:C:\\ProgramData\\Microsoft\\Windows Defender\\Definition Updates\\StableEngineEtwLocation\\mpengine_etw.dll\"\r\nCurrentDirectory: C:\\Windows\\system32\\\r\nUser: NT AUTHORITY\\SYSTEM\r\nLogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}\r\nLogonId: 0x3E7\r\nTerminalSessionId: 0\r\nIntegrityLevel: System\r\nHashes: MD5=1F970DDF2061B33C148E72604D2170FB,SHA256=5293A95BE8F320A3AF6D8C1D5E937F13D0EE2925B9B13538487DEC0181EF5432,IMPHASH=D3310B6271278C48FE7AE9F4AD5259B6\r\nParentProcessGuid: {d6bfa4eb-1a15-6b1b-d003-000000000100}\r\nParentProcessId: 7816\r\nParentImage: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\nParentCommandLine: \"C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\4.18.26100.4-0\\MsMpEng.exe\"\r\nParentUser: NT AUTHORITY\\SYSTEM"
+    }
+]
+

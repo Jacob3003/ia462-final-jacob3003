@@ -1,0 +1,21 @@
+﻿title: Windows Local User Account Created
+id: 7b6a1c10-2f31-4d42-9a11-001462000002
+status: experimental
+description: Detects successful creation of a local Windows user account.
+references:
+  - https://attack.mitre.org/techniques/T1136/001/
+author: IA462 Security Project
+date: 2026/12/10
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4720
+  condition: selection
+falsepositives:
+  - Authorized user provisioning
+level: medium
+tags:
+  - attack.persistence
+  - attack.t1136.001

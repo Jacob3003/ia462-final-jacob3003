@@ -1,0 +1,26 @@
+﻿title: Suspicious PowerShell Command Execution
+id: 7b6a1c10-2f31-4d42-9a11-001462000001
+status: experimental
+description: Detects PowerShell commands using encoded commands, hidden windows, or download-related options.
+references:
+  - https://attack.mitre.org/techniques/T1059/001/
+author: IA462 Security Project
+date: 2026/12/10
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '\powershell.exe'
+    CommandLine|contains:
+      - '-EncodedCommand'
+      - '-enc '
+      - '-WindowStyle Hidden'
+      - 'DownloadString'
+  condition: selection
+falsepositives:
+  - Authorized administrative scripts
+level: high
+tags:
+  - attack.execution
+  - attack.t1059.001

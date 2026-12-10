@@ -1,0 +1,1403 @@
+﻿[
+    {
+        "TimeCreated":  "\/Date(1796938870348)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E4\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0xf90\r\n\tNew Process Name:\tC:\\Windows\\System32\\sppsvc.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x278\r\n\tCreator Process Name:\tC:\\Windows\\System32\\services.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938870089)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E4\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x172c\r\n\tNew Process Name:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x2fc\r\n\tCreator Process Name:\tC:\\Windows\\System32\\svchost.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938869993)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x152c\r\n\tNew Process Name:\tC:\\Windows\\System32\\conhost.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x1d6c\r\n\tCreator Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938869989)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x1d6c\r\n\tNew Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x1e88\r\n\tCreator Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938869940)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E4\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x18d4\r\n\tNew Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x1e88\r\n\tCreator Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938869883)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x1a2c\r\n\tNew Process Name:\tC:\\Windows\\System32\\conhost.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x210\r\n\tCreator Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938869818)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x210\r\n\tNew Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MpCmdRun.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x1e88\r\n\tCreator Process Name:\tC:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\MsMpEng.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853376)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853376)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853375)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853373)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853373)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853373)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853370)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853370)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853369)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853349)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x1cb4\r\n\tProcess Name:\t\tC:\\Windows\\System32\\taskhostw.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853349)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tGuest\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x1cb4\r\n\tProcess Name:\t\tC:\\Windows\\System32\\taskhostw.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853348)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tDefaultAccount\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x1cb4\r\n\tProcess Name:\t\tC:\\Windows\\System32\\taskhostw.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853348)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tAdministrator\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x1cb4\r\n\tProcess Name:\t\tC:\\Windows\\System32\\taskhostw.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853149)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x19a8\r\n\tNew Process Name:\tC:\\Windows\\System32\\smartscreen.exe\r\n\tToken Elevation Type:\t%%1938\r\n\tMandatory Label:\t\tS-1-16-8192\r\n\tCreator Process ID:\t0x2fc\r\n\tCreator Process Name:\tC:\\Windows\\System32\\svchost.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938853095)\/",
+        "Id":  5382,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Vault credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nThis event occurs when a user reads a stored vault credential."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938852970)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x1cb4\r\n\tNew Process Name:\tC:\\Windows\\System32\\taskhostw.exe\r\n\tToken Elevation Type:\t%%1936\r\n\tMandatory Label:\t\tS-1-16-16384\r\n\tCreator Process ID:\t0x3fc\r\n\tCreator Process Name:\tC:\\Windows\\System32\\svchost.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938665120)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x1f7c\r\n\tNew Process Name:\tC:\\Windows\\System32\\notepad.exe\r\n\tToken Elevation Type:\t%%1937\r\n\tMandatory Label:\t\tS-1-16-12288\r\n\tCreator Process ID:\t0x1b00\r\n\tCreator Process Name:\tC:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938613455)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x1b40\r\n\tNew Process Name:\tC:\\Windows\\System32\\reg.exe\r\n\tToken Elevation Type:\t%%1937\r\n\tMandatory Label:\t\tS-1-16-12288\r\n\tCreator Process ID:\t0x1b00\r\n\tCreator Process Name:\tC:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938607280)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x2d8\r\n\tNew Process Name:\tC:\\Windows\\System32\\reg.exe\r\n\tToken Elevation Type:\t%%1937\r\n\tMandatory Label:\t\tS-1-16-12288\r\n\tCreator Process ID:\t0x1b00\r\n\tCreator Process Name:\tC:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938600926)\/",
+        "Id":  4688,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A new process has been created.\r\n\r\nCreator Subject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nTarget Subject:\r\n\tSecurity ID:\t\tS-1-0-0\r\n\tAccount Name:\t\t-\r\n\tAccount Domain:\t\t-\r\n\tLogon ID:\t\t0x0\r\n\r\nProcess Information:\r\n\tNew Process ID:\t\t0x179c\r\n\tNew Process Name:\tC:\\Windows\\System32\\auditpol.exe\r\n\tToken Elevation Type:\t%%1937\r\n\tMandatory Label:\t\tS-1-16-12288\r\n\tCreator Process ID:\t0x1b00\r\n\tCreator Process Name:\tC:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\n\tProcess Command Line:\t\r\n\r\nToken Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.\r\n\r\nType 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.\r\n\r\nType 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.\r\n\r\nType 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938547563)\/",
+        "Id":  4719,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "System audit policy was changed.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nAudit Policy Change:\r\n\tCategory:\t\tDetailed Tracking\r\n\tSubcategory:\t\tProcess Creation\r\n\tSubcategory GUID:\t{0cce922b-69ae-11d9-bed3-505054503030}\r\n\tChanges:\t\tSuccess Added, Failure added"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938266404)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x14c4\r\n\tProcess Name:\t\tC:\\Program Files\\Git\\usr\\bin\\sh.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938266170)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\tRead Operation:\t\tRead Credential\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938265471)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x1524\r\n\tProcess Name:\t\tC:\\Program Files\\Git\\usr\\bin\\sh.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938261444)\/",
+        "Id":  4672,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Special privileges assigned to new logon.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\r\nPrivileges:\t\tSeAssignPrimaryTokenPrivilege\r\n\t\t\tSeTcbPrivilege\r\n\t\t\tSeSecurityPrivilege\r\n\t\t\tSeTakeOwnershipPrivilege\r\n\t\t\tSeLoadDriverPrivilege\r\n\t\t\tSeBackupPrivilege\r\n\t\t\tSeRestorePrivilege\r\n\t\t\tSeDebugPrivilege\r\n\t\t\tSeAuditPrivilege\r\n\t\t\tSeSystemEnvironmentPrivilege\r\n\t\t\tSeImpersonatePrivilege\r\n\t\t\tSeDelegateSessionUserImpersonatePrivilege"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938261444)\/",
+        "Id":  4624,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "An account was successfully logged on.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nLogon Information:\r\n\tLogon Type:\t\t5\r\n\tRestricted Admin Mode:\t-\r\n\tVirtual Account:\t\tNo\r\n\tElevated Token:\t\tYes\r\n\r\nImpersonation Level:\t\tImpersonation\r\n\r\nNew Logon:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\tLinked Logon ID:\t\t0x0\r\n\tNetwork Account Name:\t-\r\n\tNetwork Account Domain:\t-\r\n\tLogon GUID:\t\t{00000000-0000-0000-0000-000000000000}\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x278\r\n\tProcess Name:\t\tC:\\Windows\\System32\\services.exe\r\n\r\nNetwork Information:\r\n\tWorkstation Name:\t-\r\n\tSource Network Address:\t-\r\n\tSource Port:\t\t-\r\n\r\nDetailed Authentication Information:\r\n\tLogon Process:\t\tAdvapi  \r\n\tAuthentication Package:\tNegotiate\r\n\tTransited Services:\t-\r\n\tPackage Name (NTLM only):\t-\r\n\tKey Length:\t\t0\r\n\r\nThis event is generated when a logon session is created. It is generated on the computer that was accessed.\r\n\r\nThe subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.\r\n\r\nThe logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).\r\n\r\nThe New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.\r\n\r\nThe network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.\r\n\r\nThe impersonation level field indicates the extent to which a process in the logon session can impersonate.\r\n\r\nThe authentication information fields provide detailed information about this specific logon request.\r\n\t- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.\r\n\t- Transited services indicate which intermediate services have participated in this logon request.\r\n\t- Package name indicates which sub-protocol was used among the NTLM protocols.\r\n\t- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938261208)\/",
+        "Id":  4672,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Special privileges assigned to new logon.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\r\nPrivileges:\t\tSeAssignPrimaryTokenPrivilege\r\n\t\t\tSeTcbPrivilege\r\n\t\t\tSeSecurityPrivilege\r\n\t\t\tSeTakeOwnershipPrivilege\r\n\t\t\tSeLoadDriverPrivilege\r\n\t\t\tSeBackupPrivilege\r\n\t\t\tSeRestorePrivilege\r\n\t\t\tSeDebugPrivilege\r\n\t\t\tSeAuditPrivilege\r\n\t\t\tSeSystemEnvironmentPrivilege\r\n\t\t\tSeImpersonatePrivilege\r\n\t\t\tSeDelegateSessionUserImpersonatePrivilege"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938261208)\/",
+        "Id":  4624,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "An account was successfully logged on.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nLogon Information:\r\n\tLogon Type:\t\t5\r\n\tRestricted Admin Mode:\t-\r\n\tVirtual Account:\t\tNo\r\n\tElevated Token:\t\tYes\r\n\r\nImpersonation Level:\t\tImpersonation\r\n\r\nNew Logon:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\tLinked Logon ID:\t\t0x0\r\n\tNetwork Account Name:\t-\r\n\tNetwork Account Domain:\t-\r\n\tLogon GUID:\t\t{00000000-0000-0000-0000-000000000000}\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x278\r\n\tProcess Name:\t\tC:\\Windows\\System32\\services.exe\r\n\r\nNetwork Information:\r\n\tWorkstation Name:\t-\r\n\tSource Network Address:\t-\r\n\tSource Port:\t\t-\r\n\r\nDetailed Authentication Information:\r\n\tLogon Process:\t\tAdvapi  \r\n\tAuthentication Package:\tNegotiate\r\n\tTransited Services:\t-\r\n\tPackage Name (NTLM only):\t-\r\n\tKey Length:\t\t0\r\n\r\nThis event is generated when a logon session is created. It is generated on the computer that was accessed.\r\n\r\nThe subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.\r\n\r\nThe logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).\r\n\r\nThe New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.\r\n\r\nThe network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.\r\n\r\nThe impersonation level field indicates the extent to which a process in the logon session can impersonate.\r\n\r\nThe authentication information fields provide detailed information about this specific logon request.\r\n\t- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.\r\n\t- Transited services indicate which intermediate services have participated in this logon request.\r\n\t- Package name indicates which sub-protocol was used among the NTLM protocols.\r\n\t- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938255893)\/",
+        "Id":  4672,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Special privileges assigned to new logon.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\r\nPrivileges:\t\tSeAssignPrimaryTokenPrivilege\r\n\t\t\tSeTcbPrivilege\r\n\t\t\tSeSecurityPrivilege\r\n\t\t\tSeTakeOwnershipPrivilege\r\n\t\t\tSeLoadDriverPrivilege\r\n\t\t\tSeBackupPrivilege\r\n\t\t\tSeRestorePrivilege\r\n\t\t\tSeDebugPrivilege\r\n\t\t\tSeAuditPrivilege\r\n\t\t\tSeSystemEnvironmentPrivilege\r\n\t\t\tSeImpersonatePrivilege\r\n\t\t\tSeDelegateSessionUserImpersonatePrivilege"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938255893)\/",
+        "Id":  4624,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "An account was successfully logged on.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nLogon Information:\r\n\tLogon Type:\t\t5\r\n\tRestricted Admin Mode:\t-\r\n\tVirtual Account:\t\tNo\r\n\tElevated Token:\t\tYes\r\n\r\nImpersonation Level:\t\tImpersonation\r\n\r\nNew Logon:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\tLinked Logon ID:\t\t0x0\r\n\tNetwork Account Name:\t-\r\n\tNetwork Account Domain:\t-\r\n\tLogon GUID:\t\t{00000000-0000-0000-0000-000000000000}\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x278\r\n\tProcess Name:\t\tC:\\Windows\\System32\\services.exe\r\n\r\nNetwork Information:\r\n\tWorkstation Name:\t-\r\n\tSource Network Address:\t-\r\n\tSource Port:\t\t-\r\n\r\nDetailed Authentication Information:\r\n\tLogon Process:\t\tAdvapi  \r\n\tAuthentication Package:\tNegotiate\r\n\tTransited Services:\t-\r\n\tPackage Name (NTLM only):\t-\r\n\tKey Length:\t\t0\r\n\r\nThis event is generated when a logon session is created. It is generated on the computer that was accessed.\r\n\r\nThe subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.\r\n\r\nThe logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).\r\n\r\nThe New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.\r\n\r\nThe network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.\r\n\r\nThe impersonation level field indicates the extent to which a process in the logon session can impersonate.\r\n\r\nThe authentication information fields provide detailed information about this specific logon request.\r\n\t- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.\r\n\t- Transited services indicate which intermediate services have participated in this logon request.\r\n\t- Package name indicates which sub-protocol was used among the NTLM protocols.\r\n\t- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938243094)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938243094)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938243091)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938243090)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938242943)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938242943)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938242943)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938238364)\/",
+        "Id":  4799,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A security-enabled local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nGroup:\r\n\tSecurity ID:\t\tS-1-5-32-551\r\n\tGroup Name:\t\tBackup Operators\r\n\tGroup Domain:\t\tBuiltin\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x3fc\r\n\tProcess Name:\t\tC:\\Windows\\System32\\svchost.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938238363)\/",
+        "Id":  4799,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A security-enabled local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nGroup:\r\n\tSecurity ID:\t\tS-1-5-32-544\r\n\tGroup Name:\t\tAdministrators\r\n\tGroup Domain:\t\tBuiltin\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x3fc\r\n\tProcess Name:\t\tC:\\Windows\\System32\\svchost.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234751)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234749)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234749)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234749)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234685)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234683)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234683)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234682)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234243)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234242)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234238)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938234238)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233909)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233909)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233908)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233905)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233905)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233905)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233874)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233874)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233874)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233871)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233871)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938233871)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938232754)\/",
+        "Id":  4672,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Special privileges assigned to new logon.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\r\nPrivileges:\t\tSeAssignPrimaryTokenPrivilege\r\n\t\t\tSeTcbPrivilege\r\n\t\t\tSeSecurityPrivilege\r\n\t\t\tSeTakeOwnershipPrivilege\r\n\t\t\tSeLoadDriverPrivilege\r\n\t\t\tSeBackupPrivilege\r\n\t\t\tSeRestorePrivilege\r\n\t\t\tSeDebugPrivilege\r\n\t\t\tSeAuditPrivilege\r\n\t\t\tSeSystemEnvironmentPrivilege\r\n\t\t\tSeImpersonatePrivilege\r\n\t\t\tSeDelegateSessionUserImpersonatePrivilege"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938232754)\/",
+        "Id":  4624,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "An account was successfully logged on.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nLogon Information:\r\n\tLogon Type:\t\t5\r\n\tRestricted Admin Mode:\t-\r\n\tVirtual Account:\t\tNo\r\n\tElevated Token:\t\tYes\r\n\r\nImpersonation Level:\t\tImpersonation\r\n\r\nNew Logon:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\tLinked Logon ID:\t\t0x0\r\n\tNetwork Account Name:\t-\r\n\tNetwork Account Domain:\t-\r\n\tLogon GUID:\t\t{00000000-0000-0000-0000-000000000000}\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x278\r\n\tProcess Name:\t\tC:\\Windows\\System32\\services.exe\r\n\r\nNetwork Information:\r\n\tWorkstation Name:\t-\r\n\tSource Network Address:\t-\r\n\tSource Port:\t\t-\r\n\r\nDetailed Authentication Information:\r\n\tLogon Process:\t\tAdvapi  \r\n\tAuthentication Package:\tNegotiate\r\n\tTransited Services:\t-\r\n\tPackage Name (NTLM only):\t-\r\n\tKey Length:\t\t0\r\n\r\nThis event is generated when a logon session is created. It is generated on the computer that was accessed.\r\n\r\nThe subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.\r\n\r\nThe logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).\r\n\r\nThe New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.\r\n\r\nThe network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.\r\n\r\nThe impersonation level field indicates the extent to which a process in the logon session can impersonate.\r\n\r\nThe authentication information fields provide detailed information about this specific logon request.\r\n\t- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.\r\n\t- Transited services indicate which intermediate services have participated in this logon request.\r\n\t- Package name indicates which sub-protocol was used among the NTLM protocols.\r\n\t- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+    },
+    {
+        "TimeCreated":  "\/Date(1796938232654)\/",
+        "Id":  4672,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Special privileges assigned to new logon.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\r\nPrivileges:\t\tSeAssignPrimaryTokenPrivilege\r\n\t\t\tSeTcbPrivilege\r\n\t\t\tSeSecurityPrivilege\r\n\t\t\tSeTakeOwnershipPrivilege\r\n\t\t\tSeLoadDriverPrivilege\r\n\t\t\tSeBackupPrivilege\r\n\t\t\tSeRestorePrivilege\r\n\t\t\tSeDebugPrivilege\r\n\t\t\tSeAuditPrivilege\r\n\t\t\tSeSystemEnvironmentPrivilege\r\n\t\t\tSeImpersonatePrivilege\r\n\t\t\tSeDelegateSessionUserImpersonatePrivilege"
+    },
+    {
+        "TimeCreated":  "\/Date(1796938232654)\/",
+        "Id":  4624,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "An account was successfully logged on.\r\n\r\nSubject:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tWIN-RO745OKSP1C$\r\n\tAccount Domain:\t\tWORKGROUP\r\n\tLogon ID:\t\t0x3E7\r\n\r\nLogon Information:\r\n\tLogon Type:\t\t5\r\n\tRestricted Admin Mode:\t-\r\n\tVirtual Account:\t\tNo\r\n\tElevated Token:\t\tYes\r\n\r\nImpersonation Level:\t\tImpersonation\r\n\r\nNew Logon:\r\n\tSecurity ID:\t\tS-1-5-18\r\n\tAccount Name:\t\tSYSTEM\r\n\tAccount Domain:\t\tNT AUTHORITY\r\n\tLogon ID:\t\t0x3E7\r\n\tLinked Logon ID:\t\t0x0\r\n\tNetwork Account Name:\t-\r\n\tNetwork Account Domain:\t-\r\n\tLogon GUID:\t\t{00000000-0000-0000-0000-000000000000}\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x278\r\n\tProcess Name:\t\tC:\\Windows\\System32\\services.exe\r\n\r\nNetwork Information:\r\n\tWorkstation Name:\t-\r\n\tSource Network Address:\t-\r\n\tSource Port:\t\t-\r\n\r\nDetailed Authentication Information:\r\n\tLogon Process:\t\tAdvapi  \r\n\tAuthentication Package:\tNegotiate\r\n\tTransited Services:\t-\r\n\tPackage Name (NTLM only):\t-\r\n\tKey Length:\t\t0\r\n\r\nThis event is generated when a logon session is created. It is generated on the computer that was accessed.\r\n\r\nThe subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.\r\n\r\nThe logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).\r\n\r\nThe New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.\r\n\r\nThe network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.\r\n\r\nThe impersonation level field indicates the extent to which a process in the logon session can impersonate.\r\n\r\nThe authentication information fields provide detailed information about this specific logon request.\r\n\t- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.\r\n\t- Transited services indicate which intermediate services have participated in this logon request.\r\n\t- Package name indicates which sub-protocol was used among the NTLM protocols.\r\n\t- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924539498)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x3a8\r\n\tProcess Name:\t\tC:\\Program Files\\Git\\usr\\bin\\sh.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796924539253)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\tRead Operation:\t\tRead Credential\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924539191)\/",
+        "Id":  4798,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "A user\u0027s local group membership was enumerated.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\r\nUser:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\r\nProcess Information:\r\n\tProcess ID:\t\t0x14e0\r\n\tProcess Name:\t\tC:\\Program Files\\Git\\usr\\bin\\sh.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1796924169378)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF655\r\n\tRead Operation:\t\tRead Credential\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148923)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148923)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148923)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148923)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148922)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148922)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148922)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148922)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148922)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148921)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148921)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148921)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148908)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148907)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148907)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148907)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148906)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148906)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148906)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148906)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148905)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148905)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148905)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148904)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148899)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148899)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148898)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148898)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148898)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148898)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148898)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148897)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148897)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148897)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148897)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148892)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tRead Credential\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148890)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148890)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148890)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148890)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148889)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148889)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148889)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148889)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148889)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148888)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148888)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148888)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148887)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148887)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148886)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148859)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148859)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148858)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148858)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148858)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148858)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148857)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148857)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148857)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148857)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148857)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148856)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148846)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148844)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148844)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148844)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148844)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148844)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148844)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148843)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148843)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148843)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148843)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148843)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148839)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148838)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148838)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148838)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148838)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148838)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148837)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148837)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148837)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148837)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148837)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148833)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tRead Credential\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148832)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148832)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148832)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148831)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148831)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148831)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148831)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148830)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148830)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148830)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148830)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148830)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148830)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148829)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148829)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148695)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148694)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148693)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148693)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148692)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148660)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148659)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148659)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148659)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148658)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148657)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148657)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148657)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148657)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148657)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148656)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148656)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148656)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148656)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    },
+    {
+        "TimeCreated":  "\/Date(1796924148656)\/",
+        "Id":  5379,
+        "ProviderName":  "Microsoft-Windows-Security-Auditing",
+        "LevelDisplayName":  "Information",
+        "Message":  "Credential Manager credentials were read.\r\n\r\nSubject:\r\n\tSecurity ID:\t\t[REDACTED-SID]\r\n\tAccount Name:\t\tjacob\r\n\tAccount Domain:\t\t[REDACTED-COMPUTER]\r\n\tLogon ID:\t\t0x2CF68D\r\n\tRead Operation:\t\tEnumerate Credentials\r\n\r\nThis event occurs when a user performs a read operation on stored credentials in Credential Manager."
+    }
+]
+
