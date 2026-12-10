@@ -1,0 +1,15 @@
+=== Defender Exclusion Paths ===
+=== Defender Exclusion Extensions ===
+=== Defender Exclusion Processes ===
+=== Defender Protection Settings ===
+
+
+AntivirusEnabled          : True
+RealTimeProtectionEnabled : True
+BehaviorMonitorEnabled    : True
+IoavProtectionEnabled     : True
+AntispywareEnabled        : True
+
+
+
+

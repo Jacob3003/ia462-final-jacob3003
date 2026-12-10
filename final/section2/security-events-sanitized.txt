@@ -1,0 +1,1618 @@
+
+
+TimeCreated  : 12/10/2026 9:14:41 AM
+Id           : 4672
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Special privileges assigned to new logon.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		SYSTEM
+               	Account Domain:		NT AUTHORITY
+               	Logon ID:		0x3E7
+               
+               Privileges:		SeAssignPrimaryTokenPrivilege
+               			SeTcbPrivilege
+               			SeSecurityPrivilege
+               			SeTakeOwnershipPrivilege
+               			SeLoadDriverPrivilege
+               			SeBackupPrivilege
+               			SeRestorePrivilege
+               			SeDebugPrivilege
+               			SeAuditPrivilege
+               			SeSystemEnvironmentPrivilege
+               			SeImpersonatePrivilege
+               			SeDelegateSessionUserImpersonatePrivilege
+
+TimeCreated  : 12/10/2026 9:14:41 AM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-RO745OKSP1C$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		5
+               	Restricted Admin Mode:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-18
+               	Account Name:		SYSTEM
+               	Account Domain:		NT AUTHORITY
+               	Logon ID:		0x3E7
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x278
+               	Process Name:		C:\Windows\System32\services.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as 
+               the Server service, or a local process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left 
+               blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+               	- Transited services indicate which intermediate services have participated in this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Read Credential
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:05:23 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:04:36 AM
+Id           : 4799
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : A security-enabled local group membership was enumerated.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF655
+               
+               Group:
+               	Security ID:		S-1-5-32-544
+               	Group Name:		Administrators
+               	Group Domain:		Builtin
+               
+               Process Information:
+               	Process ID:		0x3fc
+               	Process Name:		C:\Windows\System32\svchost.exe
+
+TimeCreated  : 12/10/2026 9:04:35 AM
+Id           : 4672
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Special privileges assigned to new logon.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		SYSTEM
+               	Account Domain:		NT AUTHORITY
+               	Logon ID:		0x3E7
+               
+               Privileges:		SeAssignPrimaryTokenPrivilege
+               			SeTcbPrivilege
+               			SeSecurityPrivilege
+               			SeTakeOwnershipPrivilege
+               			SeLoadDriverPrivilege
+               			SeBackupPrivilege
+               			SeRestorePrivilege
+               			SeDebugPrivilege
+               			SeAuditPrivilege
+               			SeSystemEnvironmentPrivilege
+               			SeImpersonatePrivilege
+               			SeDelegateSessionUserImpersonatePrivilege
+
+TimeCreated  : 12/10/2026 9:04:35 AM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-RO745OKSP1C$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		5
+               	Restricted Admin Mode:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-18
+               	Account Name:		SYSTEM
+               	Account Domain:		NT AUTHORITY
+               	Logon ID:		0x3E7
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x278
+               	Process Name:		C:\Windows\System32\services.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as 
+               the Server service, or a local process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left 
+               blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+               	- Transited services indicate which intermediate services have participated in this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated  : 12/10/2026 9:04:33 AM
+Id           : 4726
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : A user account was deleted.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF655
+               
+               Target Account:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1000
+               	Account Name:		defaultuser0
+               	Account Domain:		[REDACTED-COMPUTER]
+               
+               Additional Information:
+               	Privileges	-
+
+TimeCreated  : 12/10/2026 9:04:33 AM
+Id           : 4729
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : A member was removed from a security-enabled global group.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF655
+               
+               Member:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1000
+               	Account Name:		-
+               
+               Group:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-513
+               	Group Name:		None
+               	Group Domain:		[REDACTED-COMPUTER]
+               
+               Additional Information:
+               	Privileges:		-
+
+TimeCreated  : 12/10/2026 9:04:33 AM
+Id           : 4733
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : A member was removed from a security-enabled local group.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF655
+               
+               Member:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1000
+               	Account Name:		-
+               
+               Group:
+               	Security ID:		S-1-5-32-545
+               	Group Name:		Users
+               	Group Domain:		Builtin
+               
+               Additional Information:
+               	Privileges:		-
+
+TimeCreated  : 12/10/2026 9:03:24 AM
+Id           : 4672
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Special privileges assigned to new logon.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		SYSTEM
+               	Account Domain:		NT AUTHORITY
+               	Logon ID:		0x3E7
+               
+               Privileges:		SeAssignPrimaryTokenPrivilege
+               			SeTcbPrivilege
+               			SeSecurityPrivilege
+               			SeTakeOwnershipPrivilege
+               			SeLoadDriverPrivilege
+               			SeBackupPrivilege
+               			SeRestorePrivilege
+               			SeDebugPrivilege
+               			SeAuditPrivilege
+               			SeSystemEnvironmentPrivilege
+               			SeImpersonatePrivilege
+               			SeDelegateSessionUserImpersonatePrivilege
+
+TimeCreated  : 12/10/2026 9:03:24 AM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-RO745OKSP1C$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		5
+               	Restricted Admin Mode:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-18
+               	Account Name:		SYSTEM
+               	Account Domain:		NT AUTHORITY
+               	Logon ID:		0x3E7
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x278
+               	Process Name:		C:\Windows\System32\services.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as 
+               the Server service, or a local process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left 
+               blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+               	- Transited services indicate which intermediate services have participated in this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+TimeCreated  : 12/10/2026 9:03:09 AM
+Id           : 5379
+ProviderName : Microsoft-Windows-Security-Auditing
+Message      : Credential Manager credentials were read.
+               
+               Subject:
+               	Security ID:		S-1-5-21-1837559443-126232604-372461016-1001
+               	Account Name:		[REDACTED-USER]
+               	Account Domain:		[REDACTED-COMPUTER]
+               	Logon ID:		0x2CF68D
+               	Read Operation:		Enumerate Credentials
+               
+               This event occurs when a user performs a read operation on stored credentials in Credential Manager.
+
+
+
+
+

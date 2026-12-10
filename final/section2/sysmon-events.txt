@@ -1,0 +1,209 @@
+
+
+TimeCreated : 12/10/2026 9:08:18 AM
+Id          : 11
+Message     : File created:
+              RuleName: -
+              UtcTime: 2026-12-10 17:08:18.004
+              ProcessGuid: {d6bfa4eb-dc81-6b1a-4b02-000000000100}
+              ProcessId: 3672
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\[REDACTED-USER]\AppData\Local\Temp\__PSScriptPolicyTest_dwvnobw3.gho.ps1
+              CreationUtcTime: 2026-12-10 17:08:18.004
+              User: [REDACTED-COMPUTER]\[REDACTED-USER]
+
+TimeCreated : 12/10/2026 9:08:17 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-10 17:08:17.640
+              ProcessGuid: {d6bfa4eb-dc81-6b1a-4b02-000000000100}
+              ProcessId: 3672
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows PowerShell
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -Command Get-Process
+              CurrentDirectory: C:\Users\[REDACTED-USER]\
+              User: [REDACTED-COMPUTER]\[REDACTED-USER]
+              LogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}
+              LogonId: 0x2CF655
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=6726185B70B5ADF05E8A1A1DF82EBF30,SHA256=64DD55E1C2373DEED25C2776F553C632E58C45E56A0E4639DFD54EE97EAB9C19,IMPHASH=E30
+              07C8E0098D06ABF617EEE6F0C5ABD
+              ParentProcessGuid: {d6bfa4eb-d83e-6b1a-5701-000000000100}
+              ParentProcessId: 5552
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: [REDACTED-COMPUTER]\[REDACTED-USER]
+
+TimeCreated : 12/10/2026 9:08:14 AM
+Id          : 3
+Message     : Network connection detected:
+              RuleName: Usermode
+              UtcTime: 2026-12-10 17:08:12.243
+              ProcessGuid: {d6bfa4eb-d83e-6b1a-5601-000000000100}
+              ProcessId: 4496
+              Image: C:\Users\[REDACTED-USER]\AppData\Local\Microsoft\OneDrive\OneDrive.exe
+              User: [REDACTED-COMPUTER]\[REDACTED-USER]
+              Protocol: tcp
+              Initiated: true
+              SourceIsIpv6: false
+              SourceIp: [REDACTED-IP]
+              SourceHostname: [REDACTED-COMPUTER].localdomain
+              SourcePort: 50340
+              SourcePortName: -
+              DestinationIsIpv6: false
+              DestinationIp: 150.171.22.11
+              DestinationHostname: -
+              DestinationPort: 443
+              DestinationPortName: https
+
+TimeCreated : 12/10/2026 9:08:07 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-10 17:08:07.142
+              ProcessGuid: {d6bfa4eb-dc77-6b1a-4a02-000000000100}
+              ProcessId: 3280
+              Image: C:\Windows\System32\notepad.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Notepad
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: NOTEPAD.EXE
+              CommandLine: "C:\Windows\system32\notepad.exe"
+              CurrentDirectory: C:\Users\[REDACTED-USER]\
+              User: [REDACTED-COMPUTER]\[REDACTED-USER]
+              LogonGuid: {d6bfa4eb-d7bd-6b1a-55f6-2c0000000000}
+              LogonId: 0x2CF655
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=E60295D4D202496C1D689343BB58C9E0,SHA256=BAEFAFD4C558E8EC66A5772B8AC8DC18D51789CCAF97BE5FC66CD63A71CAF75C,IMPHASH=09E
+              D737A03DB7295BF734A9953F6EB5E
+              ParentProcessGuid: {d6bfa4eb-d83e-6b1a-5701-000000000100}
+              ParentProcessId: 5552
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: [REDACTED-COMPUTER]\[REDACTED-USER]
+
+TimeCreated : 12/10/2026 9:07:42 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-10 17:07:42.461
+              ProcessGuid: {d6bfa4eb-dc5e-6b1a-4902-000000000100}
+              ProcessId: 5892
+              Image: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+              FileVersion: 158.0.4370.61
+              Description: Microsoft Edge
+              Product: Microsoft Edge
+              Company: Microsoft Corporation
+              OriginalFileName: msedge.exe
+              CommandLine: "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility 
+              --utility-sub-type=unzip.mojom.Unzipper --lang=en-US --service-sandbox-type=service --ram-no-pressure-read-main-dll 
+              --metrics-shmem-handle=284,i,2190096570138027246,1998870678529036821,524288 
+              --field-trial-handle=2260,i,9851082894317684610,15782612872935951927,262144 --variations-seed-version 
+              --pseudonymization-salt-handle=2264,i,1930631910639853283,11770251827785290563,4 --trace-process-track-uuid=3190709071582679753 
+              --mojo-platform-channel-handle=7292 /prefetch:8
+              CurrentDirectory: C:\Program Files (x86)\Microsoft\Edge\Application\158.0.4370.61\
+              User: [REDACTED-COMPUTER]\[REDACTED-USER]
+              LogonGuid: {d6bfa4eb-d7bd-6b1a-8df6-2c0000000000}
+              LogonId: 0x2CF68D
+              TerminalSessionId: 2
+              IntegrityLevel: Low
+              Hashes: MD5=A39724E8B6878E93D827FC1A9B1BEEC1,SHA256=A650903E4105D1524E5E71AA19A38879699A803E9393BB60BE5A5238C5ED85BD,IMPHASH=68E
+              4D30565D823574F8F067C0E3B4490
+              ParentProcessGuid: {d6bfa4eb-d807-6b1a-ee00-000000000100}
+              ParentProcessId: 3352
+              ParentImage: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+              ParentCommandLine: "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --continue-active-setup
+              ParentUser: [REDACTED-COMPUTER]\[REDACTED-USER]
+
+TimeCreated : 12/10/2026 9:06:49 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-10 17:06:49.826
+              ProcessGuid: {d6bfa4eb-dc29-6b1a-4802-000000000100}
+              ProcessId: 940
+              Image: C:\Windows\System32\wbem\unsecapp.exe
+              FileVersion: 10.0.19041.3758 (WinBuild.160101.0800)
+              Description: Sink to receive asynchronous callbacks for WMI client application
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: unsecapp.dll
+              CommandLine: C:\Windows\system32\wbem\unsecapp.exe -Embedding
+              CurrentDirectory: C:\Windows\system32\
+              User: NT AUTHORITY\SYSTEM
+              LogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}
+              LogonId: 0x3E7
+              TerminalSessionId: 0
+              IntegrityLevel: System
+              Hashes: MD5=6A52BF4F5C32CAEE4B5BD84C970B2841,SHA256=E6AA98ECFBA5A27F6946A5C4169854A1791888C4AEE97578BA56563A6BF83C0C,IMPHASH=87E
+              54E3D04D772F26002D8B564B2426C
+              ParentProcessGuid: {00000000-0000-0000-0000-000000000000}
+              ParentProcessId: 764
+              ParentImage: -
+              ParentCommandLine: -
+              ParentUser: -
+
+TimeCreated : 12/10/2026 9:06:48 AM
+Id          : 5
+Message     : Process terminated:
+              RuleName: -
+              UtcTime: 2026-12-10 17:06:48.751
+              ProcessGuid: {d6bfa4eb-dc27-6b1a-4402-000000000100}
+              ProcessId: 8184
+              Image: C:\Users\[REDACTED-USER]\Downloads\Sysmon\sysmon64.exe
+              User: [REDACTED-COMPUTER]\[REDACTED-USER]
+
+TimeCreated : 12/10/2026 9:06:47 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-12-10 17:06:47.714
+              ProcessGuid: {d6bfa4eb-dc27-6b1a-4702-000000000100}
+              ProcessId: 5180
+              Image: C:\Windows\Sysmon64.exe
+              FileVersion: 15.30.0.0
+              Description: System activity monitor
+              Product: Sysinternals Sysmon
+              Company: Sysinternals - www.sysinternals.com
+              OriginalFileName: sysmon64.exe
+              CommandLine: C:\Windows\Sysmon64.exe
+              CurrentDirectory: C:\Windows\system32\
+              User: NT AUTHORITY\SYSTEM
+              LogonGuid: {d6bfa4eb-00f9-6b1b-e703-000000000000}
+              LogonId: 0x3E7
+              TerminalSessionId: 0
+              IntegrityLevel: System
+              Hashes: MD5=8CA4C76A2AC112B413E557BA132335EC,SHA256=1A5186D20F3AC172036AE67838DFD2368767EE2FF2BC551E9DFBB8EAFDAAB551,IMPHASH=4E2
+              DCD230A1C9CC85CCCB8E5DB001227
+              ParentProcessGuid: {00000000-0000-0000-0000-000000000000}
+              ParentProcessId: 632
+              ParentImage: -
+              ParentCommandLine: -
+              ParentUser: -
+
+TimeCreated : 12/10/2026 9:06:47 AM
+Id          : 4
+Message     : Sysmon service state changed:
+              UtcTime: 2026-12-10 17:06:47.737
+              State: Started
+              Version: 15.30.0.0
+              SchemaVersion: 4.91
+
+TimeCreated : 12/10/2026 9:06:47 AM
+Id          : 16
+Message     : Sysmon config state changed:
+              UtcTime: 2026-12-10 17:06:47.679
+              Configuration: C:\Users\[REDACTED-USER]\ia462-evidence\section2\sysmonconfig-export.xml
+              ConfigurationFileHash: SHA256=055FEBC600E6D7448CDF3812307275912927A62B1F94D0D933B64B294BC87162
+
+
+
+

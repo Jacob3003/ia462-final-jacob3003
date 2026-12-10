@@ -1,0 +1,11 @@
+
+
+DisableRealtimeMonitoring : False
+DisableBehaviorMonitoring : False
+DisableIOAVProtection     : False
+DisableScriptScanning     : False
+PUAProtection             : 1
+
+
+
+
