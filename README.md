@@ -1,28 +1,30 @@
 # IA 462 Final Capstone Project
 
-**Course:** IA 462 — Advanced Operating Systems Security & Administration
-
-**Student:** Jacob
+**Course:** IA 462 - Advanced Operating System Security & Administration
 
 ## Project Overview
 
-This repository contains my comprehensive IA 462 final capstone project.
+This repository contains my IA 462 security hardening and administration project
 
-The project demonstrates:
+The completed technical sections demonstrate:
 
-- Linux system hardening and osquery
-- Windows security hardening and Sysmon
-- Docker container security
-- Enterprise security policy management
-- CI/CD supply-chain security
-- Continuous security operations
-- Open-source security tool integration
-- MITRE ATT&CK threat modeling
+- Linux host hardening, including authentication, SSH, file permissions, and Lynis auditing.
+- Windows security baseline configuration, Microsoft Defender, Windows Firewall, SMBv1 hardening, and Sysmon event monitoring.
+- Docker container hardening using a multi-stage build, digest-pinned image, non-root user, read-only filesystem, dropped capabilities, no-new-privileges, and a custom seccomp profile.
 
-## Project Structure
+## Repository Structure
 
-All final project deliverables are organized under the `final/` directory.
+All project deliverables and supporting evidence are organized under `final/`.
+
+- 'final/section1/' - Linux hardening evidence.
+- 'final/section2/' - Windows security and Sysmon evidence.
+- 'final/section3/' - Docker hardening configuration and runtime evidence.
+
+## Evidence
+
+Configuration files, audit results, event logs, and runtime verification records are included in the corresponding section folders.
 
 ## Security
 
 No passwords, API keys, private credentials, or sensitive personal information should be committed to this repository.
+
