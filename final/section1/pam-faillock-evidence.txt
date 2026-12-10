@@ -1,0 +1,30 @@
+IA 462 FINAL PROJECT
+SECTION 1 - PAM FAILLOCK HARDENING
+2026-12-10T11:05:04-05:00
+
+===== FAILLOCK SETTINGS =====
+32:deny = 5
+38:fail_interval = 900
+45:unlock_time = 900
+
+===== PAM AUTHENTICATION CONFIGURATION =====
+    15	
+    16	# here are the per-package modules (the "Primary" block)
+    17	auth required pam_faillock.so preauth silent
+    18	auth [success=2 default=ignore] pam_unix.so nullok
+    19	auth [success=1 default=ignore] pam_sss.so use_first_pass
+    20	# here's the fallback if no module succeeds
+    21	auth [default=die] pam_faillock.so authfail
+    22	auth sufficient pam_faillock.so authsucc
+    23	auth requisite pam_deny.so
+    24	# prime the stack with a positive return value if there isn't one already;
+    25	# this avoids us returning an error just because nothing sets a success code
+    26	# since the modules above will each just jump around
+    27	auth	required			pam_permit.so
+    28	# and here are more per-package modules (the "Additional" block)
+    29	auth	optional			pam_cap.so 
+    30	# end of pam-auth-update confi
+
+===== CURRENT FAILLOCK STATUS =====
+jacob:
+When                Type  Source                                           Valid
