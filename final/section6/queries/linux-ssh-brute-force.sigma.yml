@@ -1,0 +1,19 @@
+title: Linux SSH Brute Force Attempts
+id: 5c8f2a91-7d43-4e6b-a102-8f9c3d5e7b20
+status: experimental
+description: Detects failed SSH password authentication attempts.
+author: IA 462 Final Project
+date: 2026/12/11
+logsource:
+    product: linux
+    service: sshd
+detection:
+    selection:
+        message|contains: 'Failed password'
+    condition: selection
+falsepositives:
+    - Users entering an incorrect password
+level: medium
+tags:
+    - attack.credential_access
+    - attack.t1110

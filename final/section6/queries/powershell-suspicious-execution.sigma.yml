@@ -1,0 +1,23 @@
+title: Suspicious PowerShell Execution
+id: 7f2a1c9e-4d63-4b81-9a25-6e8c1d3f7b40
+status: experimental
+description: Detects PowerShell execution using suspicious command-line options.
+author: IA 462 Final Project
+date: 2026/12/11
+logsource:
+    product: windows
+    category: process_creation
+detection:
+    selection:
+        Image|endswith: '\powershell.exe'
+        CommandLine|contains:
+            - '-EncodedCommand'
+            - ' -enc '
+            - ' -ExecutionPolicy Bypass'
+    condition: selection
+falsepositives:
+    - Authorized administrative scripts
+level: high
+tags:
+    - attack.execution
+    - attack.t1059.001

@@ -1,0 +1,19 @@
+title: Docker Privileged Container Execution
+id: 6b4e2c91-8d73-4a5f-b102-7c9e3d6a5f40
+status: experimental
+description: Detects Docker containers launched with privileged execution.
+author: IA 462 Final Project
+date: 2026/12/11
+logsource:
+    product: linux
+    category: process_creation
+detection:
+    selection:
+        CommandLine|contains: '--privileged'
+    condition: selection
+falsepositives:
+    - Authorized administrative container operations
+level: high
+tags:
+    - attack.privilege_escalation
+    - attack.t1611
