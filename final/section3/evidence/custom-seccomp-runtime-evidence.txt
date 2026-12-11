@@ -1,0 +1,17 @@
+IA462 Section 3 - Custom Seccomp Runtime Verification
+Date: Thu Dec 10 08:21:36 PM EST 2026
+
+=== Container Security Options ===
+["no-new-privileges:true","seccomp={\"defaultAction\":\"SCMP_ACT_ALLOW\",\"architectures\":[\"SCMP_ARCH_X86_64\"],\"syscalls\":[{\"names\":[\"add_key\",\"bpf\",\"delete_module\",\"finit_module\",\"init_module\",\"kexec_file_load\",\"kexec_load\",\"keyctl\",\"mount\",\"mount_setattr\",\"open_by_handle_at\",\"perf_event_open\",\"ptrace\",\"reboot\",\"request_key\",\"setns\",\"swapon\",\"swapoff\",\"umount\",\"umount2\",\"userfaultfd\"],\"action\":\"SCMP_ACT_ERRNO\"}]}"]
+
+=== Runtime Container Status ===
+Status=running ReadOnly=true CapDrop=["ALL"]
+
+=== Application Endpoint ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.16
+Date: Fri, 11 Dec 2026 01:21:36 GMT
+Content-Type: text/plain
+
+IA462 Hardened Container is running!
+Process User ID: 999
