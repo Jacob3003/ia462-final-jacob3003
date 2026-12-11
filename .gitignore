@@ -2,3 +2,8 @@
 # Python generated files
 __pycache__/
 *.py[cod]
+
+# Cosign private signing key
+cosign.key
+cosign-linux-amd64
+cosign-linux-amd64
