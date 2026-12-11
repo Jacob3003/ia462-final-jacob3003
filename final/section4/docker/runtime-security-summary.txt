@@ -1,0 +1,8 @@
+Status=running
+Health=healthy
+ReadOnly=true
+CapDrop=["ALL"]
+SecurityOpt=["no-new-privileges:true"]
+Memory=268435456
+NanoCPUs=1000000000
+PidsLimit=100

@@ -1,0 +1,25 @@
+=== APPLICATION ENDPOINT ===
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    58    0    58    0     0  50173      0 --:--:-- --:--:-- --:--:-- 58000
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.16
+Date: Fri, 11 Dec 2026 01:07:11 GMT
+Content-Type: text/plain
+
+IA462 Hardened Container is running!
+Process User ID: 999
+
+=== HEALTH CHECK ENDPOINT ===
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100     8    0     8    0     0   7305      0 --:--:-- --:--:-- --:--:--  8000
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.16
+Date: Fri, 11 Dec 2026 01:07:11 GMT
+Content-Type: text/plain
+
+healthy
+
+=== CONTAINER HEALTH STATUS ===
+running healthy
