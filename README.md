@@ -16,9 +16,13 @@ The completed technical sections demonstrate:
 
 All project deliverables and supporting evidence are organized under `final/`.
 
-- 'final/section1/' - Linux hardening evidence.
-- 'final/section2/' - Windows security and Sysmon evidence.
-- 'final/section3/' - Docker hardening configuration and runtime evidence.
+- `final/section1/` - Linux hardening evidence.
+- `final/section2/` - Windows security and Sysmon evidence.
+- `final/section3/` - Docker hardening configuration and runtime evidence.
+- `final/section4/` - Docker runtime security, container inspection, and Docker Bench evidence.
+- `final/section5/` - Container image signing, digest verification, and Cosign evidence.
+- `final/section6/` - Threat hunting, detection rules, logging, and incident response documentation.
+- `final/section7/` - Open-source security integration, Trivy vulnerability scanning, and GitHub Actions workflow.
 
 ## Evidence
 
