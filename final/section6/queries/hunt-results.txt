@@ -1,0 +1,991 @@
++-------+-------+----------------------+------------------------------------+-------------------------------+-------------------+
+| uid   | gid   | username             | description                        | directory                     | shell             |
++-------+-------+----------------------+------------------------------------+-------------------------------+-------------------+
+| 0     | 0     | root                 | root                               | /root                         | /bin/bash         |
+| 1     | 1     | daemon               | daemon                             | /usr/sbin                     | /usr/sbin/nologin |
+| 2     | 2     | bin                  | bin                                | /bin                          | /usr/sbin/nologin |
+| 3     | 3     | sys                  | sys                                | /dev                          | /usr/sbin/nologin |
+| 4     | 65534 | sync                 | sync                               | /bin                          | /bin/sync         |
+| 5     | 60    | games                | games                              | /usr/games                    | /usr/sbin/nologin |
+| 6     | 12    | man                  | man                                | /var/cache/man                | /usr/sbin/nologin |
+| 7     | 7     | lp                   | lp                                 | /var/spool/lpd                | /usr/sbin/nologin |
+| 8     | 8     | mail                 | mail                               | /var/mail                     | /usr/sbin/nologin |
+| 9     | 9     | news                 | news                               | /var/spool/news               | /usr/sbin/nologin |
+| 10    | 10    | uucp                 | uucp                               | /var/spool/uucp               | /usr/sbin/nologin |
+| 13    | 13    | proxy                | proxy                              | /bin                          | /usr/sbin/nologin |
+| 33    | 33    | www-data             | www-data                           | /var/www                      | /usr/sbin/nologin |
+| 34    | 34    | backup               | backup                             | /var/backups                  | /usr/sbin/nologin |
+| 38    | 38    | list                 | Mailing List Manager               | /var/list                     | /usr/sbin/nologin |
+| 39    | 39    | irc                  | ircd                               | /run/ircd                     | /usr/sbin/nologin |
+| 42    | 65534 | _apt                 |                                    | /nonexistent                  | /usr/sbin/nologin |
+| 100   | 65534 | dhcpcd               | DHCP Client Daemon,,,              | /usr/lib/dhcpcd               | /bin/false        |
+| 101   | 101   | messagebus           |                                    | /nonexistent                  | /usr/sbin/nologin |
+| 102   | 102   | syslog               |                                    | /nonexistent                  | /usr/sbin/nologin |
+| 103   | 103   | uuidd                |                                    | /run/uuidd                    | /usr/sbin/nologin |
+| 104   | 46    | usbmux               | usbmux daemon,,,                   | /var/lib/usbmux               | /usr/sbin/nologin |
+| 105   | 105   | tss                  | TPM software stack,,,              | /var/lib/tpm                  | /bin/false        |
+| 106   | 65534 | kernoops             | Kernel Oops Tracking Daemon,,,     | /                             | /usr/sbin/nologin |
+| 107   | 109   | whoopsie             |                                    | /nonexistent                  | /bin/false        |
+| 108   | 111   | avahi                | Avahi mDNS daemon,,,               | /run/avahi-daemon             | /usr/sbin/nologin |
+| 109   | 112   | tcpdump              |                                    | /nonexistent                  | /usr/sbin/nologin |
+| 110   | 113   | sssd                 | SSSD system user,,,                | /var/lib/sss                  | /usr/sbin/nologin |
+| 111   | 29    | speech-dispatcher    | Speech Dispatcher,,,               | /run/speech-dispatcher        | /bin/false        |
+| 112   | 114   | cups-pk-helper       | user for cups-pk-helper service,,, | /nonexistent                  | /usr/sbin/nologin |
+| 113   | 116   | saned                |                                    | /var/lib/saned                | /usr/sbin/nologin |
+| 114   | 117   | geoclue              |                                    | /var/lib/geoclue              | /usr/sbin/nologin |
+| 115   | 114   | cups-browsed         |                                    | /nonexistent                  | /usr/sbin/nologin |
+| 116   | 7     | hplip                | HPLIP system user,,,               | /run/hplip                    | /bin/false        |
+| 117   | 119   | rtkit                | RealtimeKit,,,                     | /proc                         | /usr/sbin/nologin |
+| 118   | 120   | colord               | colord colour management daemon,,, | /var/lib/colord               | /usr/sbin/nologin |
+| 119   | 65534 | gnome-initial-setup  |                                    | /run/gnome-initial-setup/     | /bin/false        |
+| 120   | 121   | gdm                  | Gnome Display Manager              | /var/lib/gdm3                 | /bin/false        |
+| 121   | 122   | nm-openvpn           | NetworkManager OpenVPN,,,          | /var/lib/openvpn/chroot       | /usr/sbin/nologin |
+| 122   | 65534 | sshd                 |                                    | /run/sshd                     | /usr/sbin/nologin |
+| 987   | 987   | polkitd              | User for polkitd                   | /                             | /usr/sbin/nologin |
+| 988   | 988   | gnome-remote-desktop | GNOME Remote Desktop               | /var/lib/gnome-remote-desktop | /usr/sbin/nologin |
+| 989   | 989   | fwupd-refresh        | Firmware update daemon             | /var/lib/fwupd                | /usr/sbin/nologin |
+| 990   | 990   | systemd-oom          | systemd Userspace OOM Killer       | /                             | /usr/sbin/nologin |
+| 991   | 991   | systemd-resolve      | systemd Resolver                   | /                             | /usr/sbin/nologin |
+| 996   | 996   | systemd-timesync     | systemd Time Synchronization       | /                             | /usr/sbin/nologin |
+| 998   | 998   | systemd-network      | systemd Network Management         | /                             | /usr/sbin/nologin |
+| 999   | 65534 | dnsmasq              | dnsmasq                            | /var/lib/misc                 | /usr/sbin/nologin |
+| 1000  | 1000  | jacob                | jacob                              | /home/jacob                   | /bin/bash         |
+| 1001  | 1001  | lab3-backdoor        |                                    | /home/lab3-backdoor           | /usr/sbin/nologin |
+| 65534 | 65534 | nobody               | nobody                             | /nonexistent                  | /usr/sbin/nologin |
++-------+-------+----------------------+------------------------------------+-------------------------------+-------------------+
++------+-------------+---------+-----------------+----------------------------------+
+| uid  | algorithm   | options | comment         | key_file                         |
++------+-------------+---------+-----------------+----------------------------------+
+| 1000 | ssh-ed25519 |         | ia462-lab3-test | /home/jacob/.ssh/authorized_keys |
+| 1000 | ssh-ed25519 |         | ia462-lab3-test | /home/jacob/.ssh/authorized_keys |
+| 1000 | ssh-ed25519 |         | ia462-final     | /home/jacob/.ssh/authorized_keys |
++------+-------------+---------+-----------------+----------------------------------+
++---------------------------------+----------+-----------+-------------+
+| path                            | username | groupname | permissions |
++---------------------------------+----------+-----------+-------------+
+| /bin/chage                      | root     | shadow    | G           |
+| /bin/chfn                       | root     | root      | S           |
+| /bin/chsh                       | root     | root      | S           |
+| /bin/crontab                    | root     | crontab   | G           |
+| /bin/expiry                     | root     | shadow    | G           |
+| /bin/fusermount                 | root     | root      | S           |
+| /bin/fusermount3                | root     | root      | S           |
+| /bin/gpasswd                    | root     | root      | S           |
+| /bin/mount                      | root     | root      | S           |
+| /bin/newgrp                     | root     | root      | S           |
+| /bin/passwd                     | root     | root      | S           |
+| /bin/pkexec                     | root     | root      | S           |
+| /bin/sg                         | root     | root      | S           |
+| /bin/ssh-agent                  | root     | _ssh      | G           |
+| /bin/su                         | root     | root      | S           |
+| /bin/sudo                       | root     | root      | S           |
+| /bin/sudoedit                   | root     | root      | S           |
+| /bin/umount                     | root     | root      | S           |
+| /sbin/pam_extrausers_chkpwd     | root     | shadow    | G           |
+| /sbin/pppd                      | root     | dip       | S           |
+| /sbin/unix_chkpwd               | root     | shadow    | G           |
+| /usr/bin/chage                  | root     | shadow    | G           |
+| /usr/bin/chfn                   | root     | root      | S           |
+| /usr/bin/chsh                   | root     | root      | S           |
+| /usr/bin/crontab                | root     | crontab   | G           |
+| /usr/bin/expiry                 | root     | shadow    | G           |
+| /usr/bin/fusermount             | root     | root      | S           |
+| /usr/bin/fusermount3            | root     | root      | S           |
+| /usr/bin/gpasswd                | root     | root      | S           |
+| /usr/bin/mount                  | root     | root      | S           |
+| /usr/bin/newgrp                 | root     | root      | S           |
+| /usr/bin/passwd                 | root     | root      | S           |
+| /usr/bin/pkexec                 | root     | root      | S           |
+| /usr/bin/sg                     | root     | root      | S           |
+| /usr/bin/ssh-agent              | root     | _ssh      | G           |
+| /usr/bin/su                     | root     | root      | S           |
+| /usr/bin/sudo                   | root     | root      | S           |
+| /usr/bin/sudoedit               | root     | root      | S           |
+| /usr/bin/umount                 | root     | root      | S           |
+| /usr/local/bin/lab3-suid-test   | root     | root      | S           |
+| /usr/sbin/pam_extrausers_chkpwd | root     | shadow    | G           |
+| /usr/sbin/pppd                  | root     | dip       | S           |
+| /usr/sbin/unix_chkpwd           | root     | shadow    | G           |
++---------------------------------+----------+-----------+-------------+
++-----+-------+----------+------------+------------------------------------------------------------------------------------+
+| pid | port  | protocol | address    | path                                                                               |
++-----+-------+----------+------------+------------------------------------------------------------------------------------+
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock.ttrpc                                              |
+| -1  | 0     | 0        |            | /run/snapd-snap.socket                                                             |
+| -1  | 0     | 0        |            | /tmp/.ICE-unix/1997                                                                |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/cups/cups.sock                                                                |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/s/31c5f8c195e305cf472d53677e66c75c00f2962469938dd83e98aabaa38961a7 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/notify                                                                |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/userdb/io.systemd.DynamicUser                                         |
+| -1  | 0     | 0        |            | /run/systemd/io.systemd.ManagedOOM                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock                                                    |
+| -1  | 0     | 0        |            | /tmp/.X11-unix/X0                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/syslog                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/fsck.progress                                                         |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /tmp/.X11-unix/X1                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/dev-log                                                       |
+| -1  | 0     | 0        |            | /run/systemd/journal/socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/oom/io.systemd.ManagedOOM                                             |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/udev/control                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/systemd/notify                                                      |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/systemd/private                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.dirmngr                                                     |
+| -1  | 0     | 0        |            | /run/systemd/journal/io.systemd.journal                                            |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gcr/ssh                                                             |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/control                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent.browser                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent.extra                                             |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent                                                   |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.keyboxd                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0-manager                                                  |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pk-debconf-socket                                                   |
+| -1  | 0     | 0        |            | /run/user/1000/snapd-session-agent.socket                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/speech-dispatcher/speechd.sock                                      |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent.ssh                                               |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/pkcs11                                                      |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock                                                    |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /var/run/docker/metrics.sock                                                       |
+| -1  | 0     | 0        |            | /run/gdm3/dbus/dbus-fktBNxEJ                                                       |
+| -1  | 0     | 0        |            | /var/run/docker/libnetwork/ea6c74cfa306.sock                                       |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/gdm3/dbus/dbus-J1Nixuvr                                                       |
+| -1  | 0     | 0        |            | /run/user/1000/snap.firefox/wayland-proxy-13910                                    |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/avahi-daemon/socket                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/snapd.socket                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/snapd-snap.socket                                                             |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/ssh                                                         |
+| -1  | 0     | 0        |            | /run/user/1000/gvfsd/socket-Wm8MXF9G                                               |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/.ssh                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/oom/io.systemd.ManagedOOM                                             |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/snapd-snap.socket                                                             |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gvfsd/socket-KH3i16YW                                               |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/uuidd/request                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock.ttrpc                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock                                                    |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /var/run/nri/nri.sock                                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/containerd/s/31c5f8c195e305cf472d53677e66c75c00f2962469938dd83e98aabaa38961a7 |
+| -1  | 0     | 0        |            | /run/containerd/s/62f58a28597596415a072a7858f21e4564f8c53c52be5e9d681eb5ab8bc79264 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/io.systemd.sysext                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/snap.firefox/wayland-proxy-13910                                    |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/docker.sock                                                                   |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/containerd/s/62f58a28597596415a072a7858f21e4564f8c53c52be5e9d681eb5ab8bc79264 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock.ttrpc                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/private                                                               |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/gdm3/dbus/dbus-fktBNxEJ                                                       |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/resolve/io.systemd.Resolve                                            |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/resolve/io.systemd.Resolve.Monitor                                    |
+| -1  | 0     | 0        |            | /run/systemd/io.systemd.ManagedOOM                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | @/tmp/.ICE-unix/1997                                                               |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | @/tmp/.ICE-unix/1997                                                               |
+| -1  | 0     | 0        |            | @/tmp/.X11-unix/X0                                                                 |
+| -1  | 0     | 0        |            | @/tmp/.X11-unix/X1                                                                 |
+| -1  | 0     | 0        |            | @48b4faac4141355/bus/systemd-logind/system                                         |
+| -1  | 0     | 0        |            | @24e4ca53a4b351e4/bus/systemd-timesyn/bus-api-timesync                             |
+| -1  | 0     | 0        |            | @41f24a934cd04de2/bus/systemd/bus-system                                           |
+| -1  | 0     | 0        |            | @76b42624f628d4a9/bus/systemd/bus-api-system                                       |
+| -1  | 0     | 0        |            | @272e95c1a2dc548d/bus/systemd/bus-api-user                                         |
+| -1  | 0     | 0        |            | @abf2788369f690d4/bus/systemd-resolve/bus-api-resolve                              |
+| -1  | 0     | 0        |            | @6430aa7a32e46b32/bus/systemd-oomd/bus-api-oom                                     |
+| -1  | 0     | 0        |            | @snap.firefox.gecko-crash-helper-pipe.13910                                        |
+| -1  | 0     | 2054     |            |                                                                                    |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock.ttrpc                                              |
+| -1  | 0     | 0        |            | /run/snapd-snap.socket                                                             |
+| -1  | 0     | 0        |            | /tmp/.ICE-unix/1997                                                                |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/cups/cups.sock                                                                |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/s/31c5f8c195e305cf472d53677e66c75c00f2962469938dd83e98aabaa38961a7 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/notify                                                                |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/userdb/io.systemd.DynamicUser                                         |
+| -1  | 0     | 0        |            | /run/systemd/io.systemd.ManagedOOM                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock                                                    |
+| -1  | 0     | 0        |            | /tmp/.X11-unix/X0                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/syslog                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/fsck.progress                                                         |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /tmp/.X11-unix/X1                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/dev-log                                                       |
+| -1  | 0     | 0        |            | /run/systemd/journal/socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/oom/io.systemd.ManagedOOM                                             |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/udev/control                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/systemd/notify                                                      |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/systemd/private                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.dirmngr                                                     |
+| -1  | 0     | 0        |            | /run/systemd/journal/io.systemd.journal                                            |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gcr/ssh                                                             |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/control                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent.browser                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent.extra                                             |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent                                                   |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.keyboxd                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0-manager                                                  |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pk-debconf-socket                                                   |
+| -1  | 0     | 0        |            | /run/user/1000/snapd-session-agent.socket                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/speech-dispatcher/speechd.sock                                      |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gnupg/S.gpg-agent.ssh                                               |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/pkcs11                                                      |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock                                                    |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /var/run/docker/metrics.sock                                                       |
+| -1  | 0     | 0        |            | /run/gdm3/dbus/dbus-fktBNxEJ                                                       |
+| -1  | 0     | 0        |            | /var/run/docker/libnetwork/ea6c74cfa306.sock                                       |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/gdm3/dbus/dbus-J1Nixuvr                                                       |
+| -1  | 0     | 0        |            | /run/user/1000/snap.firefox/wayland-proxy-13910                                    |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/avahi-daemon/socket                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/snapd.socket                                                                  |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/snapd-snap.socket                                                             |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/ssh                                                         |
+| -1  | 0     | 0        |            | /run/user/1000/gvfsd/socket-Wm8MXF9G                                               |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/keyring/.ssh                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/oom/io.systemd.ManagedOOM                                             |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/snapd-snap.socket                                                             |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/gvfsd/socket-KH3i16YW                                               |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/uuidd/request                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock.ttrpc                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock                                                    |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /var/run/nri/nri.sock                                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/containerd/s/31c5f8c195e305cf472d53677e66c75c00f2962469938dd83e98aabaa38961a7 |
+| -1  | 0     | 0        |            | /run/containerd/s/62f58a28597596415a072a7858f21e4564f8c53c52be5e9d681eb5ab8bc79264 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/io.systemd.sysext                                                     |
+| -1  | 0     | 0        |            | /run/user/1000/snap.firefox/wayland-proxy-13910                                    |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/docker.sock                                                                   |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/containerd/s/62f58a28597596415a072a7858f21e4564f8c53c52be5e9d681eb5ab8bc79264 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/containerd/containerd.sock.ttrpc                                              |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/private                                                               |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/gdm3/dbus/dbus-fktBNxEJ                                                       |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/resolve/io.systemd.Resolve                                            |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/resolve/io.systemd.Resolve.Monitor                                    |
+| -1  | 0     | 0        |            | /run/systemd/io.systemd.ManagedOOM                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/wayland-0                                                           |
+| -1  | 0     | 0        |            | /run/user/1000/pipewire-0                                                          |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/at-spi/bus                                                          |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /home/jacob/.cache/ibus/dbus-ThQnjNsI                                              |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | @/tmp/.ICE-unix/1997                                                               |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/pulse/native                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/user/1000/bus                                                                 |
+| -1  | 0     | 0        |            | /run/systemd/journal/stdout                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | /run/dbus/system_bus_socket                                                        |
+| -1  | 0     | 0        |            | @/tmp/.ICE-unix/1997                                                               |
+| -1  | 0     | 0        |            | @/tmp/.X11-unix/X0                                                                 |
+| -1  | 0     | 0        |            | @/tmp/.X11-unix/X1                                                                 |
+| -1  | 0     | 0        |            | @48b4faac4141355/bus/systemd-logind/system                                         |
+| -1  | 0     | 0        |            | @24e4ca53a4b351e4/bus/systemd-timesyn/bus-api-timesync                             |
+| -1  | 0     | 0        |            | @41f24a934cd04de2/bus/systemd/bus-system                                           |
+| -1  | 0     | 0        |            | @76b42624f628d4a9/bus/systemd/bus-api-system                                       |
+| -1  | 0     | 0        |            | @272e95c1a2dc548d/bus/systemd/bus-api-user                                         |
+| -1  | 0     | 0        |            | @abf2788369f690d4/bus/systemd-resolve/bus-api-resolve                              |
+| -1  | 0     | 0        |            | @6430aa7a32e46b32/bus/systemd-oomd/bus-api-oom                                     |
+| -1  | 0     | 0        |            | @snap.firefox.gecko-crash-helper-pipe.13910                                        |
+| -1  | 0     | 2054     |            |                                                                                    |
+| -1  | 22    | 6        | 0.0.0.0    |                                                                                    |
+| -1  | 22    | 6        | ::         |                                                                                    |
+| -1  | 22    | 6        | 0.0.0.0    |                                                                                    |
+| -1  | 22    | 6        | ::         |                                                                                    |
+| -1  | 53    | 6        | 127.0.0.53 |                                                                                    |
+| -1  | 53    | 6        | 127.0.0.54 |                                                                                    |
+| -1  | 53    | 17       | 127.0.0.54 |                                                                                    |
+| -1  | 53    | 17       | 127.0.0.53 |                                                                                    |
+| -1  | 53    | 6        | 127.0.0.53 |                                                                                    |
+| -1  | 53    | 6        | 127.0.0.54 |                                                                                    |
+| -1  | 53    | 17       | 127.0.0.54 |                                                                                    |
+| -1  | 53    | 17       | 127.0.0.53 |                                                                                    |
+| -1  | 631   | 6        | 127.0.0.1  |                                                                                    |
+| -1  | 631   | 6        | ::1        |                                                                                    |
+| -1  | 631   | 6        | 127.0.0.1  |                                                                                    |
+| -1  | 631   | 6        | ::1        |                                                                                    |
+| -1  | 5353  | 17       | 0.0.0.0    |                                                                                    |
+| -1  | 5353  | 17       | ::         |                                                                                    |
+| -1  | 5353  | 17       | 0.0.0.0    |                                                                                    |
+| -1  | 5353  | 17       | ::         |                                                                                    |
+| -1  | 8080  | 6        | 0.0.0.0    |                                                                                    |
+| -1  | 8080  | 6        | ::         |                                                                                    |
+| -1  | 8080  | 6        | 0.0.0.0    |                                                                                    |
+| -1  | 8080  | 6        | ::         |                                                                                    |
+| -1  | 8081  | 6        | 0.0.0.0    |                                                                                    |
+| -1  | 8081  | 6        | ::         |                                                                                    |
+| -1  | 8081  | 6        | 0.0.0.0    |                                                                                    |
+| -1  | 8081  | 6        | ::         |                                                                                    |
+| -1  | 32917 | 6        | 127.0.0.1  |                                                                                    |
+| -1  | 32917 | 6        | 127.0.0.1  |                                                                                    |
+| -1  | 37279 | 17       | 0.0.0.0    |                                                                                    |
+| -1  | 37279 | 17       | 0.0.0.0    |                                                                                    |
+| -1  | 47214 | 17       | ::         |                                                                                    |
+| -1  | 47214 | 17       | ::         |                                                                                    |
++-----+-------+----------+------------+------------------------------------------------------------------------------------+
++-----------+----------+-------+------------------+------------+--------+
+| type      | user     | tty   | host             | time       | pid    |
++-----------+----------+-------+------------------+------------+--------+
+| boot_time | reboot   | ~     | 7.0.0-43-generic | 1794962792 | 0      |
+| user      | jacob    | seat0 | login screen     | 1794962804 | 1875   |
+| user      | jacob    | tty2  | tty2             | 1794962804 | 1875   |
+| runlevel  | runlevel | ~     | 7.0.0-43-generic | 1794962825 | 53     |
+| dead      |          | pts/1 |                  | 1796952246 | 189240 |
++-----------+----------+-------+------------------+------------+--------+
++-------------------------------+--------+-------------------------------------------------------------------------------------+--------+--------------------+
+| name                          | size   | used_by                                                                             | status | address            |
++-------------------------------+--------+-------------------------------------------------------------------------------------+--------+--------------------+
+| ac97_bus                      | 12288  | snd_ac97_codec                                                                      | Live   | 0x0000000000000000 |
+| aesni_intel                   | 98304  | -                                                                                   | Live   | 0x0000000000000000 |
+| ahci                          | 53248  | -                                                                                   | Live   | 0x0000000000000000 |
+| autofs4                       | 57344  | -                                                                                   | Live   | 0x0000000000000000 |
+| binfmt_misc                   | 24576  | -                                                                                   | Live   | 0x0000000000000000 |
+| bridge                        | 421888 | -                                                                                   | Live   | 0x0000000000000000 |
+| cpuid                         | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| dmi_sysfs                     | 24576  | -                                                                                   | Live   | 0x0000000000000000 |
+| drm_ttm_helper                | 20480  | vmwgfx                                                                              | Live   | 0x0000000000000000 |
+| e1000                         | 180224 | -                                                                                   | Live   | 0x0000000000000000 |
+| efi_pstore                    | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| floppy                        | 135168 | -                                                                                   | Live   | 0x0000000000000000 |
+| gameport                      | 20480  | snd_ens1371                                                                         | Live   | 0x0000000000000000 |
+| ghash_clmulni_intel           | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| hid                           | 282624 | hid_generic,usbhid                                                                  | Live   | 0x0000000000000000 |
+| hid_generic                   | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| i2c_piix4                     | 32768  | -                                                                                   | Live   | 0x0000000000000000 |
+| i2c_smbus                     | 20480  | i2c_piix4                                                                           | Live   | 0x0000000000000000 |
+| inet_diag                     | 20480  | tcp_diag,udp_diag                                                                   | Live   | 0x0000000000000000 |
+| input_leds                    | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| intel_pmc_core                | 151552 | -                                                                                   | Live   | 0x0000000000000000 |
+| intel_pmc_ssram_telemetry     | 16384  | intel_pmc_core                                                                      | Live   | 0x0000000000000000 |
+| intel_rapl_common             | 57344  | intel_rapl_msr                                                                      | Live   | 0x0000000000000000 |
+| intel_rapl_msr                | 20480  | -                                                                                   | Live   | 0x0000000000000000 |
+| intel_uncore_frequency_common | 20480  | -                                                                                   | Live   | 0x0000000000000000 |
+| intel_vsec                    | 24576  | pmt_telemetry,intel_pmc_ssram_telemetry                                             | Live   | 0x0000000000000000 |
+| ip6_udp_tunnel                | 16384  | vxlan                                                                               | Live   | 0x0000000000000000 |
+| ip_set                        | 61440  | xt_set                                                                              | Live   | 0x0000000000000000 |
+| ip_tables                     | 32768  | -                                                                                   | Live   | 0x0000000000000000 |
+| isofs                         | 61440  | -                                                                                   | Live   | 0x0000000000000000 |
+| joydev                        | 32768  | -                                                                                   | Live   | 0x0000000000000000 |
+| libahci                       | 53248  | ahci                                                                                | Live   | 0x0000000000000000 |
+| llc                           | 16384  | bridge,stp                                                                          | Live   | 0x0000000000000000 |
+| lp                            | 32768  | -                                                                                   | Live   | 0x0000000000000000 |
+| mac_hid                       | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| mptbase                       | 122880 | mptspi,mptscsih                                                                     | Live   | 0x0000000000000000 |
+| mptscsih                      | 49152  | mptspi                                                                              | Live   | 0x0000000000000000 |
+| mptspi                        | 24576  | -                                                                                   | Live   | 0x0000000000000000 |
+| msr                           | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| nf_conntrack                  | 196608 | xt_nat,nf_conntrack_netlink,xt_conntrack,xt_MASQUERADE,nf_nat                       | Live   | 0x0000000000000000 |
+| nf_conntrack_netlink          | 57344  | -                                                                                   | Live   | 0x0000000000000000 |
+| nf_defrag_ipv4                | 12288  | nf_conntrack                                                                        | Live   | 0x0000000000000000 |
+| nf_defrag_ipv6                | 24576  | nf_conntrack                                                                        | Live   | 0x0000000000000000 |
+| nf_nat                        | 61440  | xt_nat,xt_MASQUERADE,nft_chain_nat                                                  | Live   | 0x0000000000000000 |
+| nf_tables                     | 389120 | nft_chain_nat,nft_compat                                                            | Live   | 0x0000000000000000 |
+| nfnetlink                     | 20480  | nf_conntrack_netlink,ip_set,nft_compat,nf_tables                                    | Live   | 0x0000000000000000 |
+| nft_chain_nat                 | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| nft_compat                    | 20480  | -                                                                                   | Live   | 0x0000000000000000 |
+| overlay                       | 225280 | -                                                                                   | Live   | 0x0000000000000000 |
+| parport                       | 73728  | parport_pc,ppdev,lp                                                                 | Live   | 0x0000000000000000 |
+| parport_pc                    | 53248  | -                                                                                   | Live   | 0x0000000000000000 |
+| pata_acpi                     | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| pmt_class                     | 20480  | pmt_telemetry,pmt_discovery                                                         | Live   | 0x0000000000000000 |
+| pmt_discovery                 | 24576  | pmt_telemetry                                                                       | Live   | 0x0000000000000000 |
+| pmt_telemetry                 | 16384  | intel_pmc_core                                                                      | Live   | 0x0000000000000000 |
+| ppdev                         | 24576  | -                                                                                   | Live   | 0x0000000000000000 |
+| psmouse                       | 217088 | -                                                                                   | Live   | 0x0000000000000000 |
+| qrtr                          | 53248  | -                                                                                   | Live   | 0x0000000000000000 |
+| sch_fq_codel                  | 28672  | -                                                                                   | Live   | 0x0000000000000000 |
+| scsi_transport_spi            | 40960  | mptspi                                                                              | Live   | 0x0000000000000000 |
+| serio_raw                     | 20480  | -                                                                                   | Live   | 0x0000000000000000 |
+| snd                           | 143360 | snd_ens1371,snd_ac97_codec,snd_pcm,snd_rawmidi,snd_seq,snd_seq_device,snd_timer     | Live   | 0x0000000000000000 |
+| snd_ac97_codec                | 200704 | snd_ens1371                                                                         | Live   | 0x0000000000000000 |
+| snd_ens1371                   | 40960  | -                                                                                   | Live   | 0x0000000000000000 |
+| snd_hrtimer                   | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| snd_pcm                       | 204800 | snd_ens1371,snd_ac97_codec                                                          | Live   | 0x0000000000000000 |
+| snd_rawmidi                   | 57344  | snd_ens1371,snd_seq_midi                                                            | Live   | 0x0000000000000000 |
+| snd_seq                       | 126976 | snd_seq_dummy,snd_seq_midi,snd_seq_midi_event                                       | Live   | 0x0000000000000000 |
+| snd_seq_device                | 16384  | snd_seq_midi,snd_rawmidi,snd_seq                                                    | Live   | 0x0000000000000000 |
+| snd_seq_dummy                 | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| snd_seq_midi                  | 24576  | -                                                                                   | Live   | 0x0000000000000000 |
+| snd_seq_midi_event            | 16384  | snd_seq_midi                                                                        | Live   | 0x0000000000000000 |
+| snd_timer                     | 53248  | snd_hrtimer,snd_pcm,snd_seq                                                         | Live   | 0x0000000000000000 |
+| soundcore                     | 16384  | snd                                                                                 | Live   | 0x0000000000000000 |
+| stp                           | 12288  | bridge                                                                              | Live   | 0x0000000000000000 |
+| tcp_diag                      | 20480  | -                                                                                   | Live   | 0x0000000000000000 |
+| tls                           | 163840 | -                                                                                   | Live   | 0x0000000000000000 |
+| ttm                           | 135168 | vmwgfx,drm_ttm_helper                                                               | Live   | 0x0000000000000000 |
+| udp_diag                      | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| udp_tunnel                    | 32768  | vxlan                                                                               | Live   | 0x0000000000000000 |
+| usbhid                        | 77824  | -                                                                                   | Live   | 0x0000000000000000 |
+| veth                          | 45056  | -                                                                                   | Live   | 0x0000000000000000 |
+| vga16fb                       | 36864  | -                                                                                   | Live   | 0x0000000000000000 |
+| vgastate                      | 20480  | vga16fb                                                                             | Live   | 0x0000000000000000 |
+| vmw_balloon                   | 28672  | -                                                                                   | Live   | 0x0000000000000000 |
+| vmw_vmci                      | 106496 | vmw_balloon                                                                         | Live   | 0x0000000000000000 |
+| vmwgfx                        | 475136 | -                                                                                   | Live   | 0x0000000000000000 |
+| vxlan                         | 151552 | -                                                                                   | Live   | 0x0000000000000000 |
+| x_tables                      | 65536  | xt_nat,xt_tcpudp,xt_conntrack,xt_MASQUERADE,xt_set,xt_addrtype,nft_compat,ip_tables | Live   | 0x0000000000000000 |
+| xfrm_algo                     | 16384  | xfrm_user                                                                           | Live   | 0x0000000000000000 |
+| xfrm_user                     | 65536  | -                                                                                   | Live   | 0x0000000000000000 |
+| xt_MASQUERADE                 | 16384  | -                                                                                   | Live   | 0x0000000000000000 |
+| xt_addrtype                   | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| xt_conntrack                  | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| xt_nat                        | 12288  | -                                                                                   | Live   | 0x0000000000000000 |
+| xt_set                        | 20480  | -                                                                                   | Live   | 0x0000000000000000 |
+| xt_tcpudp                     | 16384  | -                                                                                   | Live   | 0x0000000000000000 |
++-------------------------------+--------+-------------------------------------------------------------------------------------+--------+--------------------+
++-----------------+------------------------------------------------------------------+
+| path            | sha256                                                           |
++-----------------+------------------------------------------------------------------+
+| /usr/bin/passwd | ca3fc307dda8259f585bb38c70e82bd15af61e8574cd0d6e430292e328bb3477 |
+| /usr/bin/ssh    | fc47ea24323fdd5687c5aefae6fd0060faabfa8f2944c6a68f6a442fbe0dd131 |
+| /usr/bin/su     | 733113cfea21cbcc41dd6b83e23d0acf8cc96a1164dca8ba3029c83729ce5248 |
+| /usr/bin/sudo   | 6ae6665cc51295ea8aaba94a3377dafa563f950aafc6296c0704fb33401a31ff |
++-----------------+------------------------------------------------------------------+
