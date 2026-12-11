@@ -1,0 +1,2 @@
+Image: [ia462-hardened-app:1.0]
+Image ID: sha256:c418060c64c7785f9905cc38e20264a9c97c8ccbed8401375369ab0c579a79b3

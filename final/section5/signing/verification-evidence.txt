@@ -1,0 +1,10 @@
+IA462 Section 5 - Cosign Signature Verification
+Thu Dec 10 08:33:32 PM EST 2026
+
+=== Image Digest ===
+Image: [ia462-hardened-app:1.0]
+Image ID: sha256:c418060c64c7785f9905cc38e20264a9c97c8ccbed8401375369ab0c579a79b3
+
+=== Verification Result ===
+WARNING: Skipping tlog verification is an insecure practice that lacks transparency and auditability verification for the blob.
+Verified OK
