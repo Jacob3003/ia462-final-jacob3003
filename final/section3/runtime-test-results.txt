@@ -1,0 +1,29 @@
+IA 462 Section 3 - Hardened Container Runtime Test Results
+
+Environment:
+Ubuntu Linux VM running Docker Engine.
+
+Build:
+The Docker image was successfully built using the project's Dockerfile.
+Image tag: ia462-final:reproduce
+
+Container launch:
+The hardened container launch script completed successfully.
+Container name: ia462-hardened
+
+Application verification:
+Application endpoint: http://127.0.0.1:8082/
+Result: IA462 Hardened Container is running!
+Health endpoint: http://127.0.0.1:8082/healthz
+Result: healthy
+
+Security verification:
+- Container user: appuser
+- Read-only root filesystem: enabled
+- Linux capabilities: ALL dropped
+- no-new-privileges: enabled
+- Seccomp profile: ia462-seccomp.json
+- Write test: rejected, as expected, because the filesystem is read-only.
+
+Conclusion:
+The hardened container launched successfully and passed the application health check. The runtime security restrictions were confirmed through Docker inspection and a write test.
