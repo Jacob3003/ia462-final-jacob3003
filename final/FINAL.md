@@ -36,9 +36,16 @@ Reproducibility verification: The clean-host build and run commands must be test
 
 
 1.Executive Summary
-The expected result is a running container using the project's hardened runtime configuration. The grader should verify that the application is reachable using the port and access instructions defined by the project.
+For my IA 462 final project, I worked on improving security across Linux, Windows, and Docker. The main goal was to take what we learned throughout the course and apply it to a project that included system hardening, monitoring, container security, and software supply-chain protection.
 
-Reproducibility verification: The clean-host build and run commands must be tested before final submission. The final/bootstrap.sh setup script must also be included if required setup steps are necessary. Do not report reproducibility as verified until the commands have been tested on a clean environment.
+I started with Linux security by working on SSH settings, file permissions, login protection, and system auditing. On the Windows side, I worked with Microsoft Defender, Windows Firewall, Sysmon, and security event logs. I also built a Docker application and made changes to limit what the container could access and do. These included running it as a non-root user, using a read-only filesystem, dropping unnecessary capabilities, and applying seccomp restrictions.
+
+Another important part of the project was supply-chain security. I used digest-pinned images, Trivy for vulnerability scanning, and Cosign for image signing and verification. I also generated a CycloneDX Software Bill of Materials (SBOM) to document the software components found in the Docker image. GitHub and GitHub Actions helped organize the project and manage its security checks.
+
+One part I found especially useful was testing the Docker container after building it. I checked that the application started, that the health endpoint worked, and that the security restrictions were actually being enforced. I also tested the repository by cloning it into a separate folder and building and running the application again.
+
+Overall, this project helped me see how the different topics from this course connect. Security is not just about setting up a firewall or installing security software. It also involves controlling access, keeping software updated, checking dependencies, monitoring activity, and testing configurations to make sure they work.
+
 
 2.Course-Wide Threat Model
 
@@ -46,16 +53,16 @@ The following table identifies ten threats relevant to a small or mid-sized orga
 
 | # | Threat | Affected Platform | Potential Impact | Relevant Security Controls |
 |---|---|---|---|---|
-| 1 | Brute-force authentication attacks | Linux and Windows | Unauthorized access through repeated login attempts | PAM faillock, Windows Security auditing, SSH hardening |
-| 2 | Abuse of valid accounts or stolen credentials | Linux and Windows | Unauthorized access using legitimate credentials | SSH key authentication, root login disabled, account auditing |
-| 3 | Unauthorized account creation | Windows | Creation of accounts that could provide persistent access | Windows Security Event ID 4720, account monitoring |
-| 4 | Malicious PowerShell execution | Windows | Execution of unauthorized commands or scripts | Sysmon monitoring, PowerShell logging, Microsoft Defender |
-| 5 | Unauthorized Unix shell activity | Linux | Execution of commands to access or modify system resources | SSH restrictions, authentication logs, Lynis auditing |
-| 6 | Unauthorized scheduled tasks or cron jobs | Windows and Linux | Persistence through automatically executed commands | Sysmon monitoring, scheduled-task review, cron and systemd timer inspection |
-| 7 | Registry-based startup persistence | Windows | Malicious programs executing automatically during startup or login | Sysmon monitoring and registry activity review |
-| 8 | Vulnerable or malicious software dependencies | Docker and software repository | Introduction of vulnerable or untrusted software | Dependency review, image verification, vulnerability scanning |
-| 9 | Container privilege escalation or excessive permissions | Docker | Unauthorized access to container or host resources | Non-root execution, dropped capabilities, read-only filesystem, seccomp |
-| 10 | Log deletion or tampering | Linux, Windows, and Docker | Loss of evidence and reduced ability to detect suspicious activity | System logging, Sysmon, Windows Security logs, protected log storage |
+| 1 | Brute-force authentication attacks (T1110) | Linux and Windows | Unauthorized access through repeated login attempts | PAM faillock, Windows Security auditing, SSH hardening |
+| 2 | Abuse of valid accounts or stolen credentials (T1078) | Linux and Windows | Unauthorized access using legitimate credentials | SSH key authentication, root login disabled, account auditing |
+| 3 | Unauthorized account creation (T1136.001) | Windows | Creation of accounts that could provide persistent access | Windows Security Event ID 4720, account monitoring |
+| 4 | Malicious PowerShell execution (T1059.001) | Windows | Execution of unauthorized commands or scripts | Sysmon monitoring, PowerShell logging, Microsoft Defender |
+| 5 | Unauthorized Unix shell activity (T1059.004) | Linux | Execution of commands to access or modify system resources | SSH restrictions, authentication logs, Lynis auditing |
+| 6 | Unauthorized scheduled tasks or cron jobs (T1053.003, T1053.005) | Windows and Linux | Persistence through automatically executed commands | Sysmon monitoring, scheduled-task review, cron and systemd timer inspection |
+| 7 | Registry-based startup persistence (T1547.001) | Windows | Malicious programs executing automatically during startup or login | Sysmon monitoring and registry activity review |
+| 8 | Vulnerable or malicious software dependencies (T1195.001) | Docker and software repository | Introduction of vulnerable or untrusted software | Dependency review, image verification, vulnerability scanning |
+| 9 | Container escape to host (T1611) | Docker | Unauthorized access to container or host resources | Non-root execution, dropped capabilities, read-only filesystem, seccomp |
+| 10 | Log deletion or tampering (T1070.001, T1070.002) | Linux, Windows, and Docker | Loss of evidence and reduced ability to detect suspicious activity | System logging, Sysmon, Windows Security logs, protected log storage |
 
 Threat Model Limitations
 
