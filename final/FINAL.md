@@ -2,6 +2,10 @@ IA 462 Final Capstone - Security Architecture, Threat Model, and Cource-Wide Rev
 
 Reproduce
 
+git add final/FINAL.md
+git commit -m "Complete reproducibility instructions"
+git push origin main
+
 The project is designed to be cloned and built on a clean Ubuntu host with Docker installed.
 
 Prerequisites
