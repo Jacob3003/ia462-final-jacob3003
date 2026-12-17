@@ -146,9 +146,31 @@ Continuous security operations: Collect relevant events, investigate suspicious 
 
 These layers are intended to complement one another. A failure in one control should not automatically result in unrestricted access to the entire environment.
 
-4.Course Learning-Objective Crosswalk
 
-The uploaded final-project instructions identify the following course coverage areas. This table maps those areas to the project artifacts. It is a course-topic crosswalk, not a verbatim reproduction of the official syllabus objectives.
+4.Course Learning-Objective Mapping
+
+1. Enterprise patch and policy management for Docker containers
+   - Demonstrated in Sections 3 and 4 through Docker hardening, container security settings, and enterprise security policies.
+
+2. Windows and Linux best practices against supply-chain attacks
+   - Demonstrated in Sections 1, 2, and 5 through Linux hardening, Windows security controls, and supply-chain protections.
+
+3. Supply-chain security across Windows, Linux, and Docker
+   - Demonstrated in Sections 1, 2, 3, and 5 through host security, container hardening, image signing, and vulnerability scanning.
+
+4. Software Bill of Materials (SBOM)
+   - Demonstrated in Section 5 through the generated CycloneDX SBOM file (sbom.cyclonedx.json), which documents software components identified in the Docker image.
+
+5. Vulnerability management using CI/CD
+   - Demonstrated in Sections 5 and 7 through vulnerability scanning, dependency auditing, and GitHub Actions.
+
+6. Dependency pinning, version control, and hashing
+   - Demonstrated in Sections 3, 5, and 7 through digest-pinned images, Git version control, and image signing and verification.
+
+7. Third-party security scanners in GitHub CI/CD
+   - Demonstrated in Sections 5 and 7 through Trivy, scan scripts, and GitHub Actions.
+
+These project sections show how I applied the course objectives through practical security configuration, testing, and documentation. It did help that I already had some coding under me.
 
 
 
