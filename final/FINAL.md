@@ -2,9 +2,11 @@ IA 462 Final Capstone - Security Architecture, Threat Model, and Cource-Wide Rev
 
 Reproduce
 
-git add final/FINAL.md
-git commit -m "Complete reproducibility instructions"
-git push origin main
+git clone https://github.com/Jacob3003/ia462-final-jacob3003.git
+cd ia462-final-jacob3003
+./final/bootstrap.sh
+docker build -t ia462-final:reproduce -f final/section3/Dockerfile final/
+./final/section3/run-hardened.sh
 
 The project is designed to be cloned and built on a clean Ubuntu host with Docker installed.
 
