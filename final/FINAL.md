@@ -30,9 +30,8 @@ Run the hardened container
 
 ./final/section3/run-hardened.sh
 
-The expected result is a running container using the project's hardened runtime configuration. The grader should verify that the application is reachable using the port and access instructions defined by the project.
 
-Reproducibility verification: The clean-host build and run commands must be tested before final submission. The final/bootstrap.sh setup script must also be included if required setup steps are necessary. Do not report reproducibility as verified until the commands have been tested on a clean environment.
+I tested the project by cloning the repository into a separate folder on my Ubuntu VM. I ran the bootstrap script, built the Docker image, and started the hardened container. The application loaded successfully, and the health check returned "healthy." I also checked the container settings to confirm that it was running as a non-root user with a read-only filesystem and restricted capabilities.
 
 
 1.Executive Summary
