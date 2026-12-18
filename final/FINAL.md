@@ -70,87 +70,68 @@ These controls reduce the likelihood or impact of the listed threats, but they d
 The organization should regularly review alerts, update detection rules, patch vulnerable software, and test security controls.
 
 
+
 3.Cross-Platform Hardening Matrix
 
-The project uses different security mechanisms across Linux, Windows, and Docker. Each platform has its own security model, but the same goals apply: restrict access, reduce privileges, monitor activity, and protect system integrity.
+The project uses different security features across Linux, Windows, and Docker. The following comparison explains how each platform handles security and what protections were used.
 
-Security area
+Kernel Model
 
-Linux host
+Linux: The Linux kernel manages processes, permissions, and system resources.
 
-Windows host
+Windows: The Windows NT kernel uses access tokens and security descriptors to control access.
 
-Docker container
+Docker: Containers share the host kernel and use namespaces and cgroups for isolation.
 
-Kernel model
+Discretionary Access Control (DAC)
 
-Linux kernel provides process isolation, permissions, namespaces, and security modules.
+Linux: File ownership, permissions, and umask restrict access to files and directories.
 
-Windows NT kernel provides process isolation, access tokens, security descriptors, and kernel-enforced access controls.
+Windows: NTFS permissions and access control lists control access to files and system resources.
 
-Containers share the host kernel while using namespaces, cgroups, and other isolation mechanisms.
+Docker: File ownership and user permissions help restrict access inside the container.
 
-Discretionary access control (DAC)
+Mandatory Access Control (MAC)
 
-Unix ownership and permission bits control access to files and directories. The project documents a restrictive umask.
+Linux: AppArmor or SELinux can restrict what applications are allowed to do.
 
-NTFS permissions and access control lists regulate access to files and system resources.
+Windows: AppLocker and Windows Defender Application Control can limit which applications are allowed to run.
 
-Container filesystem ownership and user permissions help restrict application access.
-Mandatory access control (MAC)
+Docker: Seccomp restricts which system calls a container can use. AppArmor or SELinux can provide additional restrictions.
 
-AppArmor or SELinux can restrict application behavior beyond standard file permissions.
+Auditing and Monitoring
 
-Windows Defender Application Control or AppLocker can restrict which applications are permitted to run.
+Linux: System logs, authentication records, Lynis, and osquery help monitor system activity.
 
-Seccomp and, where configured, AppArmor or SELinux profiles restrict system calls and container behavior.
+Windows: Windows Security logs, Microsoft Defender, and Sysmon help record and monitor activity.
 
-Auditing and monitoring
+Docker: Docker logs, container inspection, and security scans help monitor container activity.
 
-Linux logs, authentication records, Lynis, and osquery provide system visibility.
+Hardening Standard
 
-Windows Security logs, Microsoft Defender, and Sysmon provide endpoint visibility.
+Linux: SSH restrictions, PAM login protection, file permissions, and Lynis auditing help secure the host.
 
-Docker logs, container inspection, runtime verification, and security scanning provide container visibility.
-Hardening standard
+Windows: Microsoft Defender, Windows Firewall, disabling SMBv1, and Sysmon monitoring help protect the system.
 
-Restrictive SSH settings, PAM faillock, file permissions, service review, and Lynis auditing.
+Docker: Multi-stage builds, non-root execution, a read-only filesystem, dropped capabilities, and seccomp restrictions help secure the container.
 
-Defender protection, Windows Firewall, SMBv1 disabled, audit policy, and Sysmon monitoring.
+Privileged-Process Risk
 
-Multi-stage builds, digest-pinned images, non-root execution, read-only filesystems, capability restrictions, seccomp, and resource limits.
+Linux: The root account has extensive system access, so administrative privileges should be limited.
 
-Privileged-process risk
+Windows: Administrator and SYSTEM accounts have broad access and should be monitored carefully.
 
-Root privileges can allow unrestricted system changes. Administrative access should be limited and monitored.
+Docker: Running a container as root can increase the damage caused by a container compromise.
 
-Administrator and SYSTEM privileges can provide broad access to the operating system.
+Supply-Chain Risk
 
-A process running as root inside a container can increase the impact of a container compromise, especially when combined with excessive capabilities or host access.
+Linux: Untrusted packages and scripts can introduce vulnerabilities or malicious software.
 
-Supply-chain risk
+Windows: Untrusted installers, scripts, and updates can introduce malicious software.
 
-Untrusted packages, scripts, and repositories can introduce malicious or vulnerable software.
+Docker: Vulnerable base images, application dependencies, and unverified images can put the application at risk.
 
-Untrusted installers, scripts, and updates can introduce malicious software.
-
-Vulnerable base images, application dependencies, build actions, and unsigned or unverified images can compromise deployments.
-
-Defense-in-Depth Strategy
-
-The project applies security at several layers:
-
-Host security: Restrict authentication, privileges, services, and access to operating-system resources.
-
-Endpoint security: Use Microsoft Defender, Windows Firewall, audit events, and Sysmon to improve visibility and protection.
-
-Container security: Reduce the container's privileges, restrict its resources, and limit filesystem and system-call access.
-
-Supply-chain security: Scan dependencies and images, review changes, and use image signing and verification.
-
-Continuous security operations: Collect relevant events, investigate suspicious activity, and document incident-response procedures.
-
-These layers are intended to complement one another. A failure in one control should not automatically result in unrestricted access to the entire environment.
+Overall, this project uses several layers of security across all three platforms. No single control can stop every attack, so access restrictions, monitoring, updates, and regular testing are all important.
 
 
 4.Course Learning-Objective Mapping
