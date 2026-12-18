@@ -183,7 +183,7 @@ I would evaluate rootless Docker, enforce image-signing verification before depl
 
 5. Establish continuous security validation
 
-I would schedule regular vulnerability assessments, configuration reviews, incident-response exercises, and recove
+I would schedule regular vulnerability assessments, configuration reviews, incident-response exercises, and recovery tests to make sure security controls continue to work as the environment changes.
 
 
 Conclusion
